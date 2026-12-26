@@ -1,0 +1,6 @@
+{
+  "name": "Tomato Live",
+  "description": "AI-powered food delivery, intelligent rider dispatch, and real-time order tracking platform connecting customers, restaurants, riders, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

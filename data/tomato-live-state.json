@@ -1,0 +1,1313 @@
+{
+  "users": [
+    {
+      "id": "usr_customer_1",
+      "name": "Aarav Mehta",
+      "role": "CUSTOMER",
+      "email": "customer@tomatolive.io",
+      "phone": "+91 98290 11223",
+      "createdAt": "2026-12-18T05:37:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_customer_2",
+      "name": "Priya Rathore",
+      "role": "CUSTOMER",
+      "email": "priya@tomatolive.io",
+      "phone": "+91 98290 22334",
+      "createdAt": "2026-12-20T07:37:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rest_1",
+      "name": "Chef Vikram Singh",
+      "role": "RESTAURANT",
+      "email": "restaurant@tomatolive.io",
+      "phone": "+91 98291 33445",
+      "createdAt": "2026-12-14T01:37:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rest_2",
+      "name": "Marco Bellini",
+      "role": "RESTAURANT",
+      "email": "marco@fornobellini.io",
+      "phone": "+91 98291 44556",
+      "createdAt": "2026-12-15T10:57:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rider_1",
+      "name": "Rohan Sharma",
+      "role": "RIDER",
+      "email": "rider@tomatolive.io",
+      "phone": "+91 98292 55667",
+      "createdAt": "2026-12-16T03:37:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rider_2",
+      "name": "Kabir Verma",
+      "role": "RIDER",
+      "email": "kabir@tomatolive.io",
+      "phone": "+91 98292 66778",
+      "createdAt": "2026-12-16T20:17:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rider_3",
+      "name": "Neha Joshi",
+      "role": "RIDER",
+      "email": "neha@tomatolive.io",
+      "phone": "+91 98292 77889",
+      "createdAt": "2026-12-17T12:57:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_rider_4",
+      "name": "Arjun Patel",
+      "role": "RIDER",
+      "email": "arjun@tomatolive.io",
+      "phone": "+91 98292 88990",
+      "createdAt": "2026-12-18T05:37:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_admin_1",
+      "name": "Ananya Kapoor",
+      "role": "ADMIN",
+      "email": "admin@tomatolive.io",
+      "phone": "+91 98293 00001",
+      "createdAt": "2026-12-09T04:57:34.827Z",
+      "passwordHash": "2d0946c2ea706f3e283d324177c767c4:5a527a298e4b3352ea239fce7d2c0c0f10d05b16730bae1cc132d33797561513134e50d8a51fc69d2003bac1fb20aed9e0d99a4caa77bf10f8599698b53c42f9",
+      "emailVerified": true
+    },
+    {
+      "id": "usr_fc6f4132054c",
+      "name": "Jitendra Sharma",
+      "role": "CUSTOMER",
+      "email": "jitubhaiya2005@gmail.com",
+      "phone": "+919460603347",
+      "createdAt": "2026-12-26T16:17:54.758Z",
+      "passwordHash": "778c0eb4aa75f3b440f47bf8798a043f:60dc72a614c69039220fcbdd8baec6949031d265d17c52446affcaec064a9de2fa7d731e29f28fbccf27ce5ff7f360f3ef74cfc071420a65d02b36d6b02db915",
+      "emailVerified": true
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1",
+      "type": "order.status.updated",
+      "message": "Order placed and awaiting kitchen confirmation.",
+      "orderId": "ord_live_101",
+      "actorRole": "CUSTOMER",
+      "createdAt": "2026-12-26T13:15:34.827Z"
+    },
+    {
+      "id": "evt_2",
+      "type": "order.status.updated",
+      "message": "Payment verified. Spice Route Kitchen accepted the order.",
+      "orderId": "ord_live_101",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T13:17:34.827Z"
+    },
+    {
+      "id": "evt_3",
+      "type": "order.status.updated",
+      "message": "Order marked READY. Intelligent dispatch job queued.",
+      "orderId": "ord_live_101",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T13:29:34.827Z"
+    },
+    {
+      "id": "evt_4",
+      "type": "delivery.offer.accepted",
+      "message": "Rider Rohan Sharma accepted delivery offer.",
+      "orderId": "ord_live_101",
+      "actorRole": "RIDER",
+      "createdAt": "2026-12-26T13:30:34.827Z"
+    },
+    {
+      "id": "evt_5",
+      "type": "order.status.updated",
+      "message": "Order picked up from Spice Route Kitchen. En route to customer.",
+      "orderId": "ord_live_101",
+      "actorRole": "RIDER",
+      "createdAt": "2026-12-26T13:32:34.827Z"
+    },
+    {
+      "id": "evt_6",
+      "type": "order.status.updated",
+      "message": "Payment verified. Forno Bellini started preparing Margherita DOP.",
+      "orderId": "ord_live_102",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T13:29:34.827Z"
+    },
+    {
+      "id": "evt_afc3a24924",
+      "type": "order.status.updated",
+      "message": "Order placed at Spice Route Kitchen for ₹809.",
+      "orderId": "ord_5821da383f",
+      "actorRole": "CUSTOMER",
+      "createdAt": "2026-12-26T16:09:04.898Z"
+    },
+    {
+      "id": "evt_d0b3e11ee9",
+      "type": "order.status.updated",
+      "message": "Payment confirmed via verified webhook (CARD).",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "eventId": "evt_pay_a02307e670ad",
+        "paymentStatus": "PAID"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:09:05.027Z"
+    },
+    {
+      "id": "evt_cd10e74c42",
+      "type": "order.status.updated",
+      "message": "Order placed at Forno Bellini for ₹567.",
+      "orderId": "ord_dc9b07df91",
+      "actorRole": "CUSTOMER",
+      "createdAt": "2026-12-26T16:18:03.726Z"
+    },
+    {
+      "id": "evt_e8ef949382",
+      "type": "order.status.updated",
+      "message": "Spice Route Kitchen accepted the order (est. 18 min prep).",
+      "orderId": "ord_5821da383f",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T16:37:44.482Z"
+    },
+    {
+      "id": "evt_cfbfd60c4f",
+      "type": "order.status.updated",
+      "message": "Spice Route Kitchen marked the order READY. Dispatching nearest available rider.",
+      "orderId": "ord_5821da383f",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T16:37:47.434Z"
+    },
+    {
+      "id": "evt_872e47ec83",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_1158ee5c446c",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:37:47.436Z"
+    },
+    {
+      "id": "evt_7ab81e3ec4",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "offerId": "off_1158ee5c446c",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:38:17.438Z"
+    },
+    {
+      "id": "evt_172b29e539",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away · batched route with ord_live_101).",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "batched": true,
+        "offerId": "off_70cba6eb752a",
+        "riderId": "rider_rohan",
+        "batchReason": "Same restaurant batch (0.0 km drop-off gap)",
+        "surgeMultiplier": 1,
+        "batchedWithOrderId": "ord_live_101"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:38:17.438Z"
+    },
+    {
+      "id": "evt_d550ea4e63",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "offerId": "off_70cba6eb752a",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:38:47.439Z"
+    },
+    {
+      "id": "evt_c9de64875d",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_02e3fa8f1332",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:38:47.439Z"
+    },
+    {
+      "id": "evt_32dba03a99",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_5821da383f",
+      "metadata": {
+        "offerId": "off_02e3fa8f1332",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T16:39:17.440Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "off_1158ee5c446c",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_5821da383f",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T16:37:47.436Z",
+      "expiresAt": "2026-12-26T16:38:17.436Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T16:38:17.438Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 1,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 0.76,
+      "estimatedEarnings": 54,
+      "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_70cba6eb752a",
+      "status": "EXPIRED",
+      "batched": true,
+      "orderId": "ord_5821da383f",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T16:38:17.438Z",
+      "expiresAt": "2026-12-26T16:38:47.438Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T16:38:47.438Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 2,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.25,
+      "estimatedEarnings": 57,
+      "batchedWithOrderId": "ord_live_101",
+      "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_02e3fa8f1332",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_5821da383f",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T16:38:47.439Z",
+      "expiresAt": "2026-12-26T16:39:17.439Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T16:39:17.440Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 3,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.43,
+      "estimatedEarnings": 58,
+      "deliveryDistanceKm": 1.31
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_live_101",
+      "tax": 29,
+      "items": [
+        {
+          "name": "Smoked Butter Chicken Masala",
+          "quantity": 1,
+          "lineTotal": 450,
+          "unitPrice": 380,
+          "menuItemId": "item_butter_chicken",
+          "selectedOptions": [
+            "Medium",
+            "Garlic Butter Naan"
+          ]
+        },
+        {
+          "name": "Blistered Garlic Naan (Set of 2)",
+          "quantity": 1,
+          "lineTotal": 130,
+          "unitPrice": 130,
+          "menuItemId": "item_garlic_naan"
+        }
+      ],
+      "total": 559,
+      "status": "PICKED_UP",
+      "readyAt": "2026-12-26T13:29:34.827Z",
+      "discount": 50,
+      "placedAt": "2026-12-26T13:15:34.827Z",
+      "subtotal": 580,
+      "delayNote": "Order is progressing on schedule.",
+      "updatedAt": "2026-12-26T13:36:34.827Z",
+      "acceptedAt": "2026-12-26T13:17:34.827Z",
+      "couponCode": "TOMATO50",
+      "customerId": "usr_customer_1",
+      "pickedUpAt": "2026-12-26T13:32:34.827Z",
+      "delayReason": "NONE",
+      "deliveryFee": 0,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_spice_route",
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID",
+      "restaurantName": "Spice Route Kitchen",
+      "assignedRiderId": "rider_rohan",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 18,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "assignedRiderName": "Rohan Sharma",
+      "specialInstructions": "Leave at the reception desk and ring bell once."
+    },
+    {
+      "id": "ord_live_102",
+      "tax": 23,
+      "items": [
+        {
+          "name": "Margherita DOP",
+          "quantity": 1,
+          "lineTotal": 450,
+          "unitPrice": 450,
+          "menuItemId": "item_margherita"
+        }
+      ],
+      "total": 508,
+      "status": "ACCEPTED",
+      "discount": 0,
+      "placedAt": "2026-12-26T13:27:34.827Z",
+      "subtotal": 450,
+      "delayNote": "Wood-fired oven baking in progress.",
+      "updatedAt": "2026-12-26T13:29:34.827Z",
+      "acceptedAt": "2026-12-26T13:29:34.827Z",
+      "customerId": "usr_customer_2",
+      "delayReason": "NONE",
+      "deliveryFee": 35,
+      "customerName": "Priya Rathore",
+      "restaurantId": "rest_forno_bellini",
+      "paymentMethod": "CARD",
+      "paymentStatus": "PAID",
+      "restaurantName": "Forno Bellini",
+      "deliveryAddress": "11 Ratanada Palace Road, Jodhpur",
+      "prepTimeMinutes": 15,
+      "deliveryLocation": {
+        "lat": 26.2335,
+        "lng": 73.0361
+      }
+    },
+    {
+      "id": "ord_hist_100",
+      "tax": 22,
+      "items": [
+        {
+          "name": "Signature Tonkotsu Ramen",
+          "quantity": 1,
+          "lineTotal": 440,
+          "unitPrice": 440,
+          "menuItemId": "item_tonkotsu"
+        }
+      ],
+      "total": 497,
+      "status": "DELIVERED",
+      "readyAt": "2026-12-26T10:58:34.827Z",
+      "discount": 0,
+      "placedAt": "2026-12-26T10:37:34.827Z",
+      "subtotal": 440,
+      "delayNote": "Delivered on time.",
+      "updatedAt": "2026-12-26T11:15:34.827Z",
+      "acceptedAt": "2026-12-26T10:39:34.827Z",
+      "customerId": "usr_customer_1",
+      "pickedUpAt": "2026-12-26T11:02:34.827Z",
+      "delayReason": "NONE",
+      "deliveredAt": "2026-12-26T11:15:34.827Z",
+      "deliveryFee": 35,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_kuro_ramen",
+      "paymentMethod": "CARD",
+      "paymentStatus": "PAID",
+      "restaurantName": "Kuro Ramen House",
+      "assignedRiderId": "rider_neha",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 20,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "assignedRiderName": "Neha Joshi"
+    },
+    {
+      "id": "ord_hist_099",
+      "tax": 34,
+      "items": [
+        {
+          "name": "Double Cheddar Smash & Fries",
+          "quantity": 2,
+          "lineTotal": 680,
+          "unitPrice": 340,
+          "menuItemId": "item_double_smash"
+        }
+      ],
+      "total": 664,
+      "status": "DELIVERED",
+      "readyAt": "2026-12-25T12:51:34.827Z",
+      "discount": 50,
+      "placedAt": "2026-12-25T12:37:34.827Z",
+      "subtotal": 680,
+      "delayNote": "Minor traffic near Residency junction added 4 minutes.",
+      "updatedAt": "2026-12-25T13:12:34.827Z",
+      "acceptedAt": "2026-12-25T12:39:34.827Z",
+      "couponCode": "TOMATO50",
+      "customerId": "usr_customer_1",
+      "pickedUpAt": "2026-12-25T12:54:34.827Z",
+      "delayReason": "TRAFFIC",
+      "deliveredAt": "2026-12-25T13:12:34.827Z",
+      "deliveryFee": 0,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_hearth_burger",
+      "paymentMethod": "UPI",
+      "paymentStatus": "PAID",
+      "restaurantName": "Hearth & Smash Co.",
+      "assignedRiderId": "rider_kabir",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 12,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "assignedRiderName": "Kabir Verma"
+    },
+    {
+      "id": "ord_hist_098",
+      "tax": 34,
+      "items": [
+        {
+          "name": "Omakase Salmon & Tuna Platter",
+          "quantity": 1,
+          "lineTotal": 680,
+          "unitPrice": 680,
+          "menuItemId": "item_nigiri_platter"
+        }
+      ],
+      "total": 714,
+      "status": "DELIVERED",
+      "readyAt": "2026-12-24T13:35:34.827Z",
+      "discount": 0,
+      "placedAt": "2026-12-24T13:17:34.827Z",
+      "subtotal": 680,
+      "delayNote": "Delivered chilled on time.",
+      "updatedAt": "2026-12-24T13:57:34.827Z",
+      "acceptedAt": "2026-12-24T13:19:34.827Z",
+      "customerId": "usr_customer_2",
+      "pickedUpAt": "2026-12-24T13:39:34.827Z",
+      "delayReason": "NONE",
+      "deliveredAt": "2026-12-24T13:57:34.827Z",
+      "deliveryFee": 0,
+      "customerName": "Priya Rathore",
+      "restaurantId": "rest_sora_sushi",
+      "paymentMethod": "WALLET",
+      "paymentStatus": "PAID",
+      "restaurantName": "Sora Sushi Bar",
+      "assignedRiderId": "rider_rohan",
+      "deliveryAddress": "11 Ratanada Palace Road, Jodhpur",
+      "prepTimeMinutes": 16,
+      "deliveryLocation": {
+        "lat": 26.2335,
+        "lng": 73.0361
+      },
+      "assignedRiderName": "Rohan Sharma"
+    },
+    {
+      "id": "ord_5821da383f",
+      "tax": 39,
+      "items": [
+        {
+          "name": "Smoked Butter Chicken Masala",
+          "quantity": 1,
+          "lineTotal": 450,
+          "unitPrice": 450,
+          "menuItemId": "item_butter_chicken",
+          "selectedOptions": [
+            "Garlic Butter Naan",
+            "Mild"
+          ]
+        },
+        {
+          "name": "Royal Paneer Makhani Bowl",
+          "quantity": 1,
+          "lineTotal": 320,
+          "unitPrice": 320,
+          "menuItemId": "item_paneer_makhani"
+        }
+      ],
+      "total": 809,
+      "status": "READY",
+      "readyAt": "2026-12-26T16:37:47.434Z",
+      "discount": 0,
+      "placedAt": "2026-12-26T16:09:04.898Z",
+      "subtotal": 770,
+      "delayNote": "All nearby riders are currently busy. Searching again automatically.",
+      "updatedAt": "2026-12-26T17:03:57.461Z",
+      "acceptedAt": "2026-12-26T16:37:44.482Z",
+      "customerId": "usr_customer_1",
+      "delayReason": "RIDER_AVAILABILITY",
+      "deliveryFee": 0,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_spice_route",
+      "paymentMethod": "CARD",
+      "paymentStatus": "PAID",
+      "idempotencyKey": "ui_usr_customer_1_1798301344916",
+      "restaurantName": "Spice Route Kitchen",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 18,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "specialInstructions": "Jitu"
+    },
+    {
+      "id": "ord_dc9b07df91",
+      "tax": 27,
+      "items": [
+        {
+          "name": "Margherita DOP",
+          "quantity": 1,
+          "lineTotal": 540,
+          "unitPrice": 540,
+          "menuItemId": "item_margherita",
+          "selectedOptions": [
+            "10\" Classic",
+            "Buffalo Mozzarella"
+          ]
+        }
+      ],
+      "total": 567,
+      "status": "PLACED",
+      "discount": 0,
+      "placedAt": "2026-12-26T16:18:03.726Z",
+      "subtotal": 540,
+      "delayNote": "Order placed and awaiting confirmation.",
+      "updatedAt": "2026-12-26T16:18:03.726Z",
+      "customerId": "usr_fc6f4132054c",
+      "delayReason": "NONE",
+      "deliveryFee": 0,
+      "customerName": "Jitendra Sharma",
+      "restaurantId": "rest_forno_bellini",
+      "paymentMethod": "COD",
+      "paymentStatus": "PENDING",
+      "idempotencyKey": "ui_usr_fc6f4132054c_1798301883723",
+      "restaurantName": "Forno Bellini",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 15,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "specialInstructions": "Jitu"
+    }
+  ],
+  "riders": [
+    {
+      "id": "rider_rohan",
+      "name": "Rohan Sharma",
+      "phone": "+91 98292 55667",
+      "rating": 4.9,
+      "userId": "usr_rider_1",
+      "heading": 110,
+      "capacity": 2,
+      "location": {
+        "lat": 26.239086,
+        "lng": 73.027934
+      },
+      "totalOffers": 423,
+      "vehicleType": "EV",
+      "availability": "ONLINE",
+      "earningsWeek": 4280,
+      "earningsToday": 640,
+      "vehicleNumber": "RJ-19-EV-4021",
+      "acceptedOffers": 405,
+      "activeOrderIds": [
+        "ord_live_101"
+      ],
+      "lastLocationAt": "2026-12-26T17:03:51.372Z",
+      "completedDeliveries": 418
+    },
+    {
+      "id": "rider_kabir",
+      "name": "Kabir Verma",
+      "phone": "+91 98292 66778",
+      "rating": 4.8,
+      "userId": "usr_rider_2",
+      "heading": 38,
+      "capacity": 2,
+      "location": {
+        "lat": 26.2355,
+        "lng": 73.0274
+      },
+      "totalOffers": 296,
+      "vehicleType": "BIKE",
+      "availability": "ONLINE",
+      "earningsWeek": 3110,
+      "earningsToday": 420,
+      "vehicleNumber": "RJ-19-BK-8812",
+      "acceptedOffers": 279,
+      "activeOrderIds": [],
+      "lastLocationAt": "2026-12-26T17:03:51.372Z",
+      "completedDeliveries": 292
+    },
+    {
+      "id": "rider_neha",
+      "name": "Neha Joshi",
+      "phone": "+91 98292 77889",
+      "rating": 4.95,
+      "userId": "usr_rider_3",
+      "heading": 210,
+      "capacity": 2,
+      "location": {
+        "lat": 26.2462,
+        "lng": 73.0241
+      },
+      "totalOffers": 541,
+      "vehicleType": "SCOOTER",
+      "availability": "ONLINE",
+      "earningsWeek": 5490,
+      "earningsToday": 785,
+      "vehicleNumber": "RJ-19-SC-2190",
+      "acceptedOffers": 528,
+      "activeOrderIds": [],
+      "lastLocationAt": "2026-12-26T17:03:51.372Z",
+      "completedDeliveries": 534
+    },
+    {
+      "id": "rider_arjun",
+      "name": "Arjun Patel",
+      "phone": "+91 98292 88990",
+      "rating": 4.7,
+      "userId": "usr_rider_4",
+      "heading": 0,
+      "capacity": 2,
+      "location": {
+        "lat": 26.2298,
+        "lng": 73.0352
+      },
+      "totalOffers": 171,
+      "vehicleType": "EV",
+      "availability": "OFFLINE",
+      "earningsWeek": 1890,
+      "earningsToday": 190,
+      "vehicleNumber": "RJ-19-EV-9044",
+      "acceptedOffers": 150,
+      "activeOrderIds": [],
+      "lastLocationAt": "2026-12-26T12:52:34.827Z",
+      "completedDeliveries": 164
+    }
+  ],
+  "coupons": [
+    {
+      "code": "TOMATO50",
+      "active": true,
+      "minOrder": 299,
+      "usageCount": 342,
+      "description": "Flat ₹50 off on orders above ₹299",
+      "maxDiscount": 50,
+      "discountType": "FLAT",
+      "discountValue": 50
+    },
+    {
+      "code": "FIRST20",
+      "active": true,
+      "minOrder": 250,
+      "usageCount": 129,
+      "description": "20% off your order up to ₹150",
+      "maxDiscount": 150,
+      "discountType": "PERCENT",
+      "discountValue": 20
+    },
+    {
+      "code": "FEAST100",
+      "active": true,
+      "minOrder": 699,
+      "usageCount": 84,
+      "description": "Flat ₹100 off on orders above ₹699",
+      "maxDiscount": 100,
+      "discountType": "FLAT",
+      "discountValue": 100
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_1",
+      "rating": 5,
+      "comment": "Butter chicken arrived steaming hot in 22 minutes and the naan stayed crisp.",
+      "createdAt": "2026-12-23T15:37:34.827Z",
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_spice_route"
+    },
+    {
+      "id": "rev_2",
+      "rating": 5,
+      "comment": "Best charred Neapolitan crust in town. Live tracking was accurate down to the minute.",
+      "createdAt": "2026-12-25T02:37:34.827Z",
+      "customerName": "Priya Rathore",
+      "restaurantId": "rest_forno_bellini"
+    },
+    {
+      "id": "rev_3",
+      "rating": 5,
+      "comment": "Broth packed separately so noodles stayed firm. Outstanding attention to detail.",
+      "createdAt": "2026-12-25T17:37:34.827Z",
+      "customerName": "Ritu Verma",
+      "restaurantId": "rest_kuro_ramen"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_ord_live_101",
+      "amount": 559,
+      "method": "UPI",
+      "status": "PAID",
+      "orderId": "ord_live_101",
+      "currency": "INR",
+      "createdAt": "2026-12-26T13:15:34.827Z",
+      "updatedAt": "2026-12-26T13:36:34.827Z",
+      "providerRef": "mock_tx_ord_live_101"
+    },
+    {
+      "id": "pay_ord_live_102",
+      "amount": 508,
+      "method": "CARD",
+      "status": "PAID",
+      "orderId": "ord_live_102",
+      "currency": "INR",
+      "createdAt": "2026-12-26T13:27:34.827Z",
+      "updatedAt": "2026-12-26T13:29:34.827Z",
+      "providerRef": "mock_tx_ord_live_102"
+    },
+    {
+      "id": "pay_ord_hist_100",
+      "amount": 497,
+      "method": "CARD",
+      "status": "PAID",
+      "orderId": "ord_hist_100",
+      "currency": "INR",
+      "createdAt": "2026-12-26T10:37:34.827Z",
+      "updatedAt": "2026-12-26T11:15:34.827Z",
+      "providerRef": "mock_tx_ord_hist_100"
+    },
+    {
+      "id": "pay_ord_hist_099",
+      "amount": 664,
+      "method": "UPI",
+      "status": "PAID",
+      "orderId": "ord_hist_099",
+      "currency": "INR",
+      "createdAt": "2026-12-25T12:37:34.827Z",
+      "updatedAt": "2026-12-25T13:12:34.827Z",
+      "providerRef": "mock_tx_ord_hist_099"
+    },
+    {
+      "id": "pay_ord_hist_098",
+      "amount": 714,
+      "method": "WALLET",
+      "status": "PAID",
+      "orderId": "ord_hist_098",
+      "currency": "INR",
+      "createdAt": "2026-12-24T13:17:34.827Z",
+      "updatedAt": "2026-12-24T13:57:34.827Z",
+      "providerRef": "mock_tx_ord_hist_098"
+    },
+    {
+      "id": "pay_758a93d6c6",
+      "amount": 809,
+      "method": "CARD",
+      "status": "PAID",
+      "orderId": "ord_5821da383f",
+      "currency": "INR",
+      "createdAt": "2026-12-26T16:09:04.898Z",
+      "updatedAt": "2026-12-26T16:09:05.027Z",
+      "providerRef": "mock_52b41bf7aa"
+    },
+    {
+      "id": "pay_e88dde533e",
+      "amount": 567,
+      "method": "COD",
+      "status": "PENDING",
+      "orderId": "ord_dc9b07df91",
+      "currency": "INR",
+      "createdAt": "2026-12-26T16:18:03.726Z",
+      "updatedAt": "2026-12-26T16:18:03.726Z",
+      "providerRef": "init_ord_dc9b07df91"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "item_butter_chicken",
+      "name": "Smoked Butter Chicken Masala",
+      "isVeg": false,
+      "price": 380,
+      "category": "Signature Curries",
+      "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
+      "isTrending": true,
+      "description": "Charcoal-grilled chicken simmered in velvety tomato cashew gravy with fenugreek butter.",
+      "isAvailable": true,
+      "restaurantId": "rest_spice_route",
+      "customizations": [
+        {
+          "name": "Spice Level",
+          "options": [
+            {
+              "label": "Mild",
+              "extraPrice": 0
+            },
+            {
+              "label": "Medium",
+              "extraPrice": 0
+            },
+            {
+              "label": "Fiery",
+              "extraPrice": 0
+            }
+          ]
+        },
+        {
+          "name": "Add Bread",
+          "options": [
+            {
+              "label": "No extra bread",
+              "extraPrice": 0
+            },
+            {
+              "label": "Garlic Butter Naan",
+              "extraPrice": 70
+            },
+            {
+              "label": "2x Tandoori Roti",
+              "extraPrice": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item_paneer_makhani",
+      "name": "Royal Paneer Makhani Bowl",
+      "isVeg": true,
+      "price": 320,
+      "category": "Signature Curries",
+      "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
+      "isTrending": true,
+      "description": "Soft house-pressed cottage cheese folded into slow-cooked heirloom tomato butter sauce with saffron rice.",
+      "isAvailable": true,
+      "restaurantId": "rest_spice_route"
+    },
+    {
+      "id": "item_garlic_naan",
+      "name": "Blistered Garlic Naan (Set of 2)",
+      "isVeg": true,
+      "price": 130,
+      "category": "Clay Oven Breads",
+      "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
+      "isTrending": false,
+      "description": "Leavened tandoor flatbread brushed with roasted garlic ghee and fresh coriander.",
+      "isAvailable": true,
+      "restaurantId": "rest_spice_route"
+    },
+    {
+      "id": "item_hyderabadi_biryani",
+      "name": "Saffron Dum Biryani",
+      "isVeg": false,
+      "price": 360,
+      "category": "Rice & Biryani",
+      "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
+      "isTrending": false,
+      "description": "Long-grain basmati steamed under pastry crust with caramelized onions, mint, and raita.",
+      "isAvailable": true,
+      "restaurantId": "rest_spice_route"
+    },
+    {
+      "id": "item_margherita",
+      "name": "Margherita DOP",
+      "isVeg": true,
+      "price": 450,
+      "category": "Wood-Fired Pizzas",
+      "imageUrl": "/src/assets/images/dish_margherita_pizza_1798138218892.jpg",
+      "isTrending": true,
+      "description": "Crushed San Marzano tomatoes, fior di latte mozzarella, sweet basil, and cold-pressed olive oil.",
+      "isAvailable": true,
+      "restaurantId": "rest_forno_bellini",
+      "customizations": [
+        {
+          "name": "Size",
+          "options": [
+            {
+              "label": "10\" Classic",
+              "extraPrice": 0
+            },
+            {
+              "label": "13\" Large",
+              "extraPrice": 180
+            }
+          ]
+        },
+        {
+          "name": "Extra Topping",
+          "options": [
+            {
+              "label": "None",
+              "extraPrice": 0
+            },
+            {
+              "label": "Buffalo Mozzarella",
+              "extraPrice": 90
+            },
+            {
+              "label": "Roasted Garlic & Chili",
+              "extraPrice": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item_diavola",
+      "name": "Calabrian Diavola",
+      "isVeg": false,
+      "price": 540,
+      "category": "Wood-Fired Pizzas",
+      "imageUrl": "/src/assets/images/dish_margherita_pizza_1798138218892.jpg",
+      "isTrending": false,
+      "description": "Spicy honey drizzle, smoky mozzarella, blistered cherry tomatoes, and fresh oregano.",
+      "isAvailable": true,
+      "restaurantId": "rest_forno_bellini"
+    },
+    {
+      "id": "item_truffle_gnocchi",
+      "name": "Black Truffle Butter Gnocchi",
+      "isVeg": true,
+      "price": 490,
+      "category": "Fresh Pasta",
+      "imageUrl": "/src/assets/images/dish_margherita_pizza_1798138218892.jpg",
+      "isTrending": false,
+      "description": "Pillow-soft potato dumplings tossed with aged Parmigiano and cracked black pepper.",
+      "isAvailable": true,
+      "restaurantId": "rest_forno_bellini"
+    },
+    {
+      "id": "item_tonkotsu",
+      "name": "Signature Tonkotsu Ramen",
+      "isVeg": false,
+      "price": 440,
+      "category": "Ramen Bowls",
+      "imageUrl": "/src/assets/images/dish_ramen_bowl_1798138217281.jpg",
+      "isTrending": true,
+      "description": "18-hour amber broth, seared chashu, jammy soy egg, crisp nori, scallions, and toasted sesame.",
+      "isAvailable": true,
+      "restaurantId": "rest_kuro_ramen",
+      "customizations": [
+        {
+          "name": "Noodle Texture",
+          "options": [
+            {
+              "label": "Standard",
+              "extraPrice": 0
+            },
+            {
+              "label": "Firm (Katame)",
+              "extraPrice": 0
+            }
+          ]
+        },
+        {
+          "name": "Add-ons",
+          "options": [
+            {
+              "label": "None",
+              "extraPrice": 0
+            },
+            {
+              "label": "Extra Ajitama Egg",
+              "extraPrice": 55
+            },
+            {
+              "label": "Chili Crisp Oil",
+              "extraPrice": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item_spicy_miso",
+      "name": "Roasted Miso Veg Ramen",
+      "isVeg": true,
+      "price": 390,
+      "category": "Ramen Bowls",
+      "imageUrl": "/src/assets/images/dish_ramen_bowl_1798138217281.jpg",
+      "isTrending": false,
+      "description": "Fermented red miso tare, charred sweet corn, shiitake mushrooms, and fragrant scallion oil.",
+      "isAvailable": true,
+      "restaurantId": "rest_kuro_ramen"
+    },
+    {
+      "id": "item_double_smash",
+      "name": "Double Cheddar Smash & Fries",
+      "isVeg": false,
+      "price": 340,
+      "category": "Smash Burgers",
+      "imageUrl": "/src/assets/images/dish_artisan_burger_1798138218956.jpg",
+      "isTrending": true,
+      "description": "Two seared patties, melted aged cheddar, vine tomato, crisp lettuce, and smoky house sauce on brioche.",
+      "isAvailable": true,
+      "restaurantId": "rest_hearth_burger"
+    },
+    {
+      "id": "item_crispy_mushroom",
+      "name": "Crispy Portobello Melt",
+      "isVeg": true,
+      "price": 295,
+      "category": "Smash Burgers",
+      "imageUrl": "/src/assets/images/dish_artisan_burger_1798138218956.jpg",
+      "isTrending": false,
+      "description": "Golden herb-crusted mushroom patty, garlic aioli, pickled shallots, and aged cheddar.",
+      "isAvailable": true,
+      "restaurantId": "rest_hearth_burger"
+    },
+    {
+      "id": "item_herb_fries",
+      "name": "Sea Salt & Rosemary Fries",
+      "isVeg": true,
+      "price": 155,
+      "category": "Sides",
+      "imageUrl": "/src/assets/images/dish_artisan_burger_1798138218956.jpg",
+      "isTrending": false,
+      "description": "Crisp double-fried shoestring potatoes tossed in flaky salt and chopped parsley.",
+      "isAvailable": true,
+      "restaurantId": "rest_hearth_burger"
+    },
+    {
+      "id": "item_nigiri_platter",
+      "name": "Omakase Salmon & Tuna Platter",
+      "isVeg": false,
+      "price": 680,
+      "category": "Chef Platters",
+      "imageUrl": "/src/assets/images/dish_sushi_platter_1798138217729.jpg",
+      "isTrending": true,
+      "description": "Five salmon nigiri, five seared tuna nigiri, and eight crisp avocado cucumber maki rolls.",
+      "isAvailable": true,
+      "restaurantId": "rest_sora_sushi"
+    },
+    {
+      "id": "item_avocado_maki",
+      "name": "Avocado Cucumber Maki (8 pcs)",
+      "isVeg": true,
+      "price": 310,
+      "category": "Maki Rolls",
+      "imageUrl": "/src/assets/images/dish_sushi_platter_1798138217729.jpg",
+      "isTrending": false,
+      "description": "Chilled ripe avocado and crisp cucumber rolled cleanly in roasted nori and seasoned rice.",
+      "isAvailable": true,
+      "restaurantId": "rest_sora_sushi"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest_spice_route",
+      "name": "Spice Route Kitchen",
+      "slug": "spice-route-kitchen",
+      "isOpen": true,
+      "rating": 4.8,
+      "address": "14 Sardarpura Road, Jodhpur",
+      "cuisine": [
+        "North Indian",
+        "Tandoor",
+        "Biryani"
+      ],
+      "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
+      "location": {
+        "lat": 26.2442,
+        "lng": 73.0168
+      },
+      "createdAt": "2026-12-14T01:37:34.827Z",
+      "priceLevel": 2,
+      "description": "Slow-simmered gravies, charred clay-oven naan, and fragrant saffron biryanis crafted fresh for every order.",
+      "ownerUserId": "usr_rest_1",
+      "reviewCount": 1248,
+      "openingHours": "11:00 AM – 11:30 PM",
+      "avgPrepMinutes": 18,
+      "deliveryRadiusKm": 8
+    },
+    {
+      "id": "rest_forno_bellini",
+      "name": "Forno Bellini",
+      "slug": "forno-bellini",
+      "isOpen": true,
+      "rating": 4.9,
+      "address": "42 Ratanada Circle, Jodhpur",
+      "cuisine": [
+        "Italian",
+        "Pizza",
+        "Pasta"
+      ],
+      "imageUrl": "/src/assets/images/dish_margherita_pizza_1798138218892.jpg",
+      "location": {
+        "lat": 26.2314,
+        "lng": 73.0298
+      },
+      "createdAt": "2026-12-15T10:57:34.827Z",
+      "priceLevel": 3,
+      "description": "72-hour fermented Neapolitan dough baked at 485°C with San Marzano tomatoes and creamy fior di latte.",
+      "ownerUserId": "usr_rest_2",
+      "reviewCount": 892,
+      "openingHours": "12:00 PM – 11:00 PM",
+      "avgPrepMinutes": 15,
+      "deliveryRadiusKm": 7
+    },
+    {
+      "id": "rest_kuro_ramen",
+      "name": "Kuro Ramen House",
+      "slug": "kuro-ramen-house",
+      "isOpen": true,
+      "rating": 4.7,
+      "address": "8 Shastri Nagar Sector C, Jodhpur",
+      "cuisine": [
+        "Japanese",
+        "Ramen",
+        "Asian"
+      ],
+      "imageUrl": "/src/assets/images/dish_ramen_bowl_1798138217281.jpg",
+      "location": {
+        "lat": 26.2356,
+        "lng": 73.0124
+      },
+      "createdAt": "2026-12-16T20:17:34.827Z",
+      "priceLevel": 2,
+      "description": "18-hour simmered bone broths, hand-pulled wheat noodles, torched chashu, and crispy gyoza.",
+      "ownerUserId": "usr_rest_1",
+      "reviewCount": 643,
+      "openingHours": "12:30 PM – 10:30 PM",
+      "avgPrepMinutes": 20,
+      "deliveryRadiusKm": 6
+    },
+    {
+      "id": "rest_hearth_burger",
+      "name": "Hearth & Smash Co.",
+      "slug": "hearth-smash-co",
+      "isOpen": true,
+      "rating": 4.6,
+      "address": "27 Residency Road, Jodhpur",
+      "cuisine": [
+        "Burgers",
+        "American",
+        "Fast Casual"
+      ],
+      "imageUrl": "/src/assets/images/dish_artisan_burger_1798138218956.jpg",
+      "location": {
+        "lat": 26.2489,
+        "lng": 73.0315
+      },
+      "createdAt": "2026-12-18T05:37:34.827Z",
+      "priceLevel": 1,
+      "description": "Lacy-edged dry-aged smash burgers stacked on warm potato brioche with herb-dusted shoestring fries.",
+      "ownerUserId": "usr_rest_2",
+      "reviewCount": 1105,
+      "openingHours": "11:30 AM – 1:00 AM",
+      "avgPrepMinutes": 12,
+      "deliveryRadiusKm": 7
+    },
+    {
+      "id": "rest_sora_sushi",
+      "name": "Sora Sushi Bar",
+      "slug": "sora-sushi-bar",
+      "isOpen": true,
+      "rating": 4.8,
+      "address": "3 Paota Main Road, Jodhpur",
+      "cuisine": [
+        "Sushi",
+        "Japanese",
+        "Healthy"
+      ],
+      "imageUrl": "/src/assets/images/dish_sushi_platter_1798138217729.jpg",
+      "location": {
+        "lat": 26.2282,
+        "lng": 73.0211
+      },
+      "createdAt": "2026-12-19T14:57:34.827Z",
+      "priceLevel": 3,
+      "description": "Precision-cut nigiri, chilled hand rolls, and crisp avocado maki prepared to order with seasoned Koshihikari rice.",
+      "ownerUserId": "usr_rest_1",
+      "reviewCount": 419,
+      "openingHours": "1:00 PM – 11:00 PM",
+      "avgPrepMinutes": 16,
+      "deliveryRadiusKm": 6
+    }
+  ],
+  "dispatchJobs": [
+    {
+      "status": "ASSIGNED",
+      "orderId": "ord_live_101",
+      "attempts": 1,
+      "createdAt": "2026-12-26T13:29:34.827Z",
+      "updatedAt": "2026-12-26T13:30:34.827Z",
+      "excludedRiderIds": []
+    },
+    {
+      "status": "RETRYING",
+      "orderId": "ord_5821da383f",
+      "attempts": 3,
+      "createdAt": "2026-12-26T16:37:47.435Z",
+      "lastError": "No eligible available riders within range or below capacity.",
+      "updatedAt": "2026-12-26T17:03:57.461Z",
+      "nextRetryAt": "2026-12-26T17:04:03.461Z",
+      "excludedRiderIds": [
+        "rider_neha",
+        "rider_rohan",
+        "rider_kabir"
+      ]
+    }
+  ],
+  "webhookEvents": [
+    {
+      "status": "PAID",
+      "eventId": "evt_pay_a02307e670ad",
+      "orderId": "ord_5821da383f",
+      "receivedAt": "2026-12-26T16:09:05.027Z"
+    }
+  ],
+  "idempotencyKeys": {
+    "ui_usr_customer_1_1798301344916": "ord_5821da383f",
+    "ui_usr_fc6f4132054c_1798301883723": "ord_dc9b07df91"
+  },
+  "orderAssignments": {
+    "ord_live_101": {
+      "offerId": "off_seed_101",
+      "orderId": "ord_live_101",
+      "riderId": "rider_rohan",
+      "assignedAt": "2026-12-26T13:30:34.827Z"
+    }
+  }
+}
