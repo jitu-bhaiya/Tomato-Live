@@ -30,6 +30,7 @@ import {
 interface RestaurantDashboardProps {
   user: PublicUser;
   onToast: (type: 'success' | 'error' | 'info', msg: string) => void;
+  onCatalogChange?: () => void;
 }
 
 type RestTab = 'overview' | 'orders' | 'menu' | 'settings';
@@ -140,7 +141,11 @@ function DishImagePicker({
   );
 }
 
-export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps) {
+export function RestaurantDashboard({
+  user,
+  onToast,
+  onCatalogChange,
+}: RestaurantDashboardProps) {
   const restaurantId = user.restaurantId ?? 'rest_spice_route';
   const [tab, setTab] = useState<RestTab>('orders');
   const [restaurant, setRestaurant] = useState<Restaurant | null>(null);
@@ -402,6 +407,7 @@ export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps)
       setNewDesc('');
       setNewImageUrl(DEFAULT_DISH_IMAGE_URL);
       await loadData();
+      onCatalogChange?.();
       onToast('success', `Added "${safeName}" to menu.`);
     } catch (err) {
       onToast('error', err instanceof Error ? err.message : 'Failed to add menu item.');
@@ -436,6 +442,7 @@ export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps)
       });
       setEditingItemId(null);
       await loadData();
+      onCatalogChange?.();
       onToast('success', `Updated "${editName.trim()}".`);
     } catch (err) {
       onToast('error', err instanceof Error ? err.message : 'Could not update menu item.');
@@ -451,6 +458,7 @@ export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps)
         body: JSON.stringify({ isAvailable: !item.isAvailable }),
       });
       await loadData();
+      onCatalogChange?.();
     } catch (err) {
       onToast('error', err instanceof Error ? err.message : 'Could not toggle availability.');
     }
@@ -461,6 +469,7 @@ export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps)
       await apiRequest(`/api/menu/${itemId}`, { method: 'DELETE' });
       if (editingItemId === itemId) setEditingItemId(null);
       await loadData();
+      onCatalogChange?.();
       onToast('info', 'Menu item removed.');
     } catch (err) {
       onToast('error', err instanceof Error ? err.message : 'Could not delete item.');

@@ -141,8 +141,8 @@ export function CustomerApp({
       .catch(() => {});
   }, []);
 
-  // Live filtered restaurants query
-  useEffect(() => {
+  // Live filtered restaurants query (also refreshes on focus and periodically)
+  const fetchRestaurants = useCallback(() => {
     const params = new URLSearchParams();
     if (search.trim()) params.set('q', search.trim());
     if (cuisine !== 'All') params.set('cuisine', cuisine);
@@ -150,29 +150,64 @@ export function CustomerApp({
     if (maxPrep < 60) params.set('maxPrep', String(maxPrep));
     params.set('sort', sortBy);
 
-    const timer = setTimeout(() => {
-      apiRequest<{ restaurants: RestaurantSummary[] }>(`/api/restaurants?${params.toString()}`)
-        .then((res) => setFilteredRestaurants(res.restaurants))
-        .catch(() => {});
-    }, 180);
-    return () => clearTimeout(timer);
+    apiRequest<{ restaurants: RestaurantSummary[] }>(`/api/restaurants?${params.toString()}`)
+      .then((res) => setFilteredRestaurants(res.restaurants))
+      .catch(() => {});
   }, [search, cuisine, minRating, maxPrep, sortBy]);
 
-  // Fetch restaurant details when selected
+  useEffect(() => {
+    const timer = setTimeout(fetchRestaurants, 180);
+    return () => clearTimeout(timer);
+  }, [fetchRestaurants]);
+
+  // Fetch restaurant details when selected (and refresh silently in background)
+  const fetchRestDetail = useCallback(
+    (restId: string, showSpinner = false) => {
+      if (showSpinner) setLoadingDetail(true);
+      apiRequest<{ restaurant: Restaurant; menu: MenuItem[]; reviews: Review[] }>(
+        `/api/restaurants/${restId}`,
+      )
+        .then((res) => setRestDetail(res))
+        .catch((err) => {
+          if (showSpinner) {
+            onToast('error', err instanceof Error ? err.message : 'Failed to load restaurant.');
+          }
+        })
+        .finally(() => {
+          if (showSpinner) setLoadingDetail(false);
+        });
+    },
+    [onToast],
+  );
+
   useEffect(() => {
     setMenuCategory('All');
     if (!selectedRestId) {
       setRestDetail(null);
       return;
     }
-    setLoadingDetail(true);
-    apiRequest<{ restaurant: Restaurant; menu: MenuItem[]; reviews: Review[] }>(
-      `/api/restaurants/${selectedRestId}`,
-    )
-      .then((res) => setRestDetail(res))
-      .catch((err) => onToast('error', err instanceof Error ? err.message : 'Failed to load restaurant.'))
-      .finally(() => setLoadingDetail(false));
-  }, [selectedRestId, onToast]);
+    fetchRestDetail(selectedRestId, true);
+  }, [selectedRestId, fetchRestDetail]);
+
+  useEffect(() => {
+    if (tab !== 'discover') return;
+    const refreshLive = () => {
+      if (document.visibilityState !== 'visible') return;
+      if (selectedRestId) {
+        fetchRestDetail(selectedRestId, false);
+      } else {
+        fetchRestaurants();
+      }
+    };
+    const interval = window.setInterval(refreshLive, 5000);
+    window.addEventListener('focus', refreshLive);
+    document.addEventListener('visibilitychange', refreshLive);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener('focus', refreshLive);
+      document.removeEventListener('visibilitychange', refreshLive);
+    };
+  }, [tab, selectedRestId, fetchRestDetail, fetchRestaurants]);
 
   const loadOrders = useCallback(async () => {
     if (!user || !getAccessToken()) return;

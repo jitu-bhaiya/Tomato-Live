@@ -52,8 +52,8 @@ export default function App() {
     else root.classList.remove('dark');
   }, [darkMode]);
 
-  // Load initial public catalog from live backend API
-  useEffect(() => {
+  // Load & refresh public catalog from live backend API
+  const refreshCatalog = useCallback(() => {
     Promise.all([
       apiRequest<{ restaurants: RestaurantSummary[] }>('/api/restaurants'),
       apiRequest<{ dishes: TrendingDish[] }>('/api/dishes/trending'),
@@ -66,6 +66,12 @@ export default function App() {
         pushToast('error', 'Unable to connect to Tomato Live API.');
       });
   }, [pushToast]);
+
+  useEffect(() => {
+    if (view === 'landing' || view === 'customer') {
+      refreshCatalog();
+    }
+  }, [view, refreshCatalog]);
 
   const roleToView = (role: UserRole): ViewMode => {
     if (role === 'RESTAURANT') return 'restaurant';
@@ -252,7 +258,11 @@ export default function App() {
               />
             )}
             {view === 'restaurant' && user && (
-              <RestaurantDashboard user={user} onToast={pushToast} />
+              <RestaurantDashboard
+                user={user}
+                onToast={pushToast}
+                onCatalogChange={refreshCatalog}
+              />
             )}
             {view === 'rider' && user && (
               <RiderDashboard user={user} onToast={pushToast} />

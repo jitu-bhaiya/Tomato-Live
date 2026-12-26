@@ -1327,30 +1327,1538 @@
       "createdAt": "2026-12-26T18:22:56.931Z"
     },
     {
-      "id": "evt_cf1fd3678f",
+      "id": "evt_d627e1c855",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_f8f555642d9f",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:23:26.933Z"
+    },
+    {
+      "id": "evt_fe0f9020de",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_b4aa0de11751",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:23:26.933Z"
+    },
+    {
+      "id": "evt_a33a547a44",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_b4aa0de11751",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:23:56.935Z"
+    },
+    {
+      "id": "evt_73c2191807",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_13705571aa05",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:23:56.936Z"
+    },
+    {
+      "id": "evt_e414e8a192",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_13705571aa05",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:24:26.938Z"
+    },
+    {
+      "id": "evt_81c995e506",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_db75d4d702f9",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:24:26.938Z"
+    },
+    {
+      "id": "evt_1bd0e1db2e",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_db75d4d702f9",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:24:56.939Z"
+    },
+    {
+      "id": "evt_920bd063f0",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_71a88669bb7f",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:24:56.939Z"
+    },
+    {
+      "id": "evt_0551761f4f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_71a88669bb7f",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:25:26.940Z"
+    },
+    {
+      "id": "evt_c3fff8eb3f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_0b985a3754c0",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:25:26.940Z"
+    },
+    {
+      "id": "evt_b4610ba2f8",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_0b985a3754c0",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:25:56.942Z"
+    },
+    {
+      "id": "evt_07533d73e7",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_cee8b3b09206",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:25:56.942Z"
+    },
+    {
+      "id": "evt_1f3e334e87",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_cee8b3b09206",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:26:26.943Z"
+    },
+    {
+      "id": "evt_d17ec86abc",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_93898eca9873",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:26:26.944Z"
+    },
+    {
+      "id": "evt_c18124553e",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_93898eca9873",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:26:56.945Z"
+    },
+    {
+      "id": "evt_a2b20bfdcb",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_30d16e20681c",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:26:56.945Z"
+    },
+    {
+      "id": "evt_49b71e9ff1",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_30d16e20681c",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:27:26.947Z"
+    },
+    {
+      "id": "evt_6f5ff04ade",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_745c994e77fa",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:27:26.947Z"
+    },
+    {
+      "id": "evt_28d1bc6b3b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_745c994e77fa",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:27:56.948Z"
+    },
+    {
+      "id": "evt_5c5b6e17ef",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_a82d12e0136e",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:27:56.949Z"
+    },
+    {
+      "id": "evt_ce02517c5b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_a82d12e0136e",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:28:26.949Z"
+    },
+    {
+      "id": "evt_12d3887a17",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_a6aa077a14a8",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:28:26.949Z"
+    },
+    {
+      "id": "evt_319a5d9f41",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_a6aa077a14a8",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:28:56.950Z"
+    },
+    {
+      "id": "evt_368ddd5fc1",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_02ff24619923",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:28:56.950Z"
+    },
+    {
+      "id": "evt_1a67839b2a",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_02ff24619923",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:29:26.952Z"
+    },
+    {
+      "id": "evt_4c0beda425",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_427d70166015",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:29:26.952Z"
+    },
+    {
+      "id": "evt_3f50a05ff6",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_427d70166015",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:29:56.953Z"
+    },
+    {
+      "id": "evt_e89ca90a6c",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_bced37397e52",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:29:56.953Z"
+    },
+    {
+      "id": "evt_2eb8ee2232",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_bced37397e52",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:30:26.953Z"
+    },
+    {
+      "id": "evt_d5bdcc1bcc",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_bae450007bd7",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:30:26.954Z"
+    },
+    {
+      "id": "evt_bf3b89d88f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_bae450007bd7",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:30:56.954Z"
+    },
+    {
+      "id": "evt_34cd5abed0",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_dc15a2db1f8d",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:30:56.955Z"
+    },
+    {
+      "id": "evt_ab952e993c",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_dc15a2db1f8d",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:31:26.955Z"
+    },
+    {
+      "id": "evt_53b22cd527",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_b86c7267bf7b",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:31:26.955Z"
+    },
+    {
+      "id": "evt_6978f6173c",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_b86c7267bf7b",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:31:56.957Z"
+    },
+    {
+      "id": "evt_a11023f501",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_7ad8821949e8",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:31:56.957Z"
+    },
+    {
+      "id": "evt_45113b9fae",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_7ad8821949e8",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:32:26.958Z"
+    },
+    {
+      "id": "evt_af913a6add",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_784fe122d743",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:32:26.958Z"
+    },
+    {
+      "id": "evt_91a7ceefad",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_784fe122d743",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:32:56.959Z"
+    },
+    {
+      "id": "evt_778f038228",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_3aaae1dd645c",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:32:56.959Z"
+    },
+    {
+      "id": "evt_da2191e076",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_3aaae1dd645c",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:33:26.960Z"
+    },
+    {
+      "id": "evt_1bdd860aed",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_9c33d400434f",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:33:26.960Z"
+    },
+    {
+      "id": "evt_6c95d8b25c",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_9c33d400434f",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:33:56.962Z"
+    },
+    {
+      "id": "evt_7aac76ce7f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_eeecd2e61a14",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:33:56.962Z"
+    },
+    {
+      "id": "evt_cc76159ffd",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_eeecd2e61a14",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:34:26.964Z"
+    },
+    {
+      "id": "evt_48f57aa476",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_bee4e9430117",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:34:26.964Z"
+    },
+    {
+      "id": "evt_696cd008d7",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_bee4e9430117",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:34:56.965Z"
+    },
+    {
+      "id": "evt_c748bd5d13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_038c81252e41",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:34:56.965Z"
+    },
+    {
+      "id": "evt_d3b45bdfe1",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_038c81252e41",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:35:26.967Z"
+    },
+    {
+      "id": "evt_8000fbdba0",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_4030d8f5e943",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:35:26.967Z"
+    },
+    {
+      "id": "evt_ef27f7e74f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_4030d8f5e943",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:35:56.969Z"
+    },
+    {
+      "id": "evt_58915b8d2a",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_833245bf374c",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:35:56.969Z"
+    },
+    {
+      "id": "evt_9606ac1863",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_833245bf374c",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:36:26.971Z"
+    },
+    {
+      "id": "evt_b9e7e7c697",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_f883bc4432b0",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:36:26.971Z"
+    },
+    {
+      "id": "evt_465a768b08",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_f883bc4432b0",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:36:56.973Z"
+    },
+    {
+      "id": "evt_ba362fdb25",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_6e4a64539570",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:36:56.974Z"
+    },
+    {
+      "id": "evt_5174ada89a",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_6e4a64539570",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:37:26.975Z"
+    },
+    {
+      "id": "evt_9148afc014",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_c389424350f9",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:37:26.975Z"
+    },
+    {
+      "id": "evt_760b3e9736",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_c389424350f9",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:37:56.977Z"
+    },
+    {
+      "id": "evt_be77cb7e37",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_5f9633a33a76",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:37:56.977Z"
+    },
+    {
+      "id": "evt_61c1ea26c1",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_5f9633a33a76",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:38:26.978Z"
+    },
+    {
+      "id": "evt_a5a355e1b5",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_903e04b0cf99",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:38:26.978Z"
+    },
+    {
+      "id": "evt_ab63b59037",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_903e04b0cf99",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:38:56.979Z"
+    },
+    {
+      "id": "evt_977d178b2e",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_d735a273d2c4",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:38:56.981Z"
+    },
+    {
+      "id": "evt_a56bafab1b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_d735a273d2c4",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:39:26.982Z"
+    },
+    {
+      "id": "evt_2c88358065",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_0cdd05a1fe04",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:39:26.982Z"
+    },
+    {
+      "id": "evt_4bcdbf23d4",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_0cdd05a1fe04",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:39:56.985Z"
+    },
+    {
+      "id": "evt_7aab32edbc",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_333d24923102",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:39:56.985Z"
+    },
+    {
+      "id": "evt_d5d9563aca",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_333d24923102",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:40:26.986Z"
+    },
+    {
+      "id": "evt_359829a4f7",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_bc7b5fb95861",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:40:26.987Z"
+    },
+    {
+      "id": "evt_e1324818fc",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_bc7b5fb95861",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:40:56.989Z"
+    },
+    {
+      "id": "evt_2732eb8c0b",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_2182b4a7d855",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:40:56.989Z"
+    },
+    {
+      "id": "evt_17d20f1679",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_2182b4a7d855",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:41:26.991Z"
+    },
+    {
+      "id": "evt_0ba017be1c",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_768eea3ab57d",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:41:26.991Z"
+    },
+    {
+      "id": "evt_f78c1413b5",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_768eea3ab57d",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:41:56.993Z"
+    },
+    {
+      "id": "evt_1584225f6e",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_fc45f1ab67db",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:41:56.995Z"
+    },
+    {
+      "id": "evt_4fc4e4b140",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_fc45f1ab67db",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:42:26.995Z"
+    },
+    {
+      "id": "evt_8a666e1978",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_e5ff68844ada",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:42:26.995Z"
+    },
+    {
+      "id": "evt_02dcf9b64c",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_e5ff68844ada",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:42:56.997Z"
+    },
+    {
+      "id": "evt_0d516b5022",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_ffccedf4e707",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:42:56.997Z"
+    },
+    {
+      "id": "evt_7f538a08a2",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_ffccedf4e707",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:43:26.999Z"
+    },
+    {
+      "id": "evt_2238f56880",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_f00934ed2b83",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:43:26.999Z"
+    },
+    {
+      "id": "evt_9f2ce4817b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_f00934ed2b83",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:43:57.001Z"
+    },
+    {
+      "id": "evt_35c1ba3084",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_1a6dcbb81814",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:43:57.001Z"
+    },
+    {
+      "id": "evt_92940b19eb",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_1a6dcbb81814",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:44:27.003Z"
+    },
+    {
+      "id": "evt_625e2eb4e0",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_cf24ef49b23c",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:44:27.003Z"
+    },
+    {
+      "id": "evt_ee1321f5f0",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_cf24ef49b23c",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:44:57.005Z"
+    },
+    {
+      "id": "evt_2ff7b48865",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_c3b98df5219b",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:44:57.005Z"
+    },
+    {
+      "id": "evt_e69be618d1",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_c3b98df5219b",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:45:27.006Z"
+    },
+    {
+      "id": "evt_8c2c09bc9b",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_70729b8ce828",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:45:27.006Z"
+    },
+    {
+      "id": "evt_d4eae301c2",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_70729b8ce828",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:45:57.007Z"
+    },
+    {
+      "id": "evt_52f1122b96",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_6a296f74e4b0",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:45:57.008Z"
+    },
+    {
+      "id": "evt_8c736ef106",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_6a296f74e4b0",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:46:27.010Z"
+    },
+    {
+      "id": "evt_68c35b5ee4",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_eefeaf2da40b",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:46:27.010Z"
+    },
+    {
+      "id": "evt_a78628da1a",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_eefeaf2da40b",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:46:57.012Z"
+    },
+    {
+      "id": "evt_4cdec09cdd",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_b93eb3b1a3b3",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:46:57.012Z"
+    },
+    {
+      "id": "evt_48d2a0d3fa",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_b93eb3b1a3b3",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:47:27.014Z"
+    },
+    {
+      "id": "evt_22cf12acd9",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_65a7a3608b66",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:47:27.014Z"
+    },
+    {
+      "id": "evt_9a5f3df271",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_65a7a3608b66",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:47:57.016Z"
+    },
+    {
+      "id": "evt_e75e48fa09",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_dad66f76cc89",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:47:57.016Z"
+    },
+    {
+      "id": "evt_28f6deda8a",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_dad66f76cc89",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:48:27.017Z"
+    },
+    {
+      "id": "evt_48aa14c3e9",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_8f6fced6eca9",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:48:27.018Z"
+    },
+    {
+      "id": "evt_712c247b65",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_8f6fced6eca9",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:48:57.020Z"
+    },
+    {
+      "id": "evt_79c124b614",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_3210d2fa7a1f",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:48:57.020Z"
+    },
+    {
+      "id": "evt_93483b6e98",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_3210d2fa7a1f",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:49:27.023Z"
+    },
+    {
+      "id": "evt_4981dc14df",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_3c87bf1414f5",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:49:27.024Z"
+    },
+    {
+      "id": "evt_d1501a099b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_3c87bf1414f5",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:49:57.025Z"
+    },
+    {
+      "id": "evt_202eedbdce",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_1c681a3ce582",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:49:57.025Z"
+    },
+    {
+      "id": "evt_e44bca7918",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "offerId": "off_1c681a3ce582",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:50:27.026Z"
+    },
+    {
+      "id": "evt_8c89cff49d",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
+      "orderId": "ord_426e4a970d",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_1e1cc79d66fc",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T18:50:27.026Z"
+    },
+    {
+      "id": "evt_b9ae70b7ba",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_1e1cc79d66fc",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:50:57.028Z"
+    },
+    {
+      "id": "evt_bc8c7b4603",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_ee7fa13d8593",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:50:57.029Z"
+    },
+    {
+      "id": "evt_1c6dc82a74",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_ee7fa13d8593",
+        "riderId": "rider_kabir"
+      },
+      "createdAt": "2026-12-26T18:51:27.030Z"
+    },
+    {
+      "id": "evt_234e00fa72",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.6 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_13cd6da8f1c9",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:51:27.031Z"
+    },
+    {
+      "id": "evt_618b3a1a31",
       "orderId": "ord_426e4a970d",
       "type": "delivery.offer.expired",
       "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
       "actorRole": "SYSTEM",
       "metadata": {
-        "offerId": "off_f8f555642d9f",
+        "offerId": "off_13cd6da8f1c9",
         "riderId": "rider_rohan"
       },
-      "createdAt": "2026-12-26T18:23:26.933Z"
+      "createdAt": "2026-12-26T18:51:57.032Z"
     },
     {
-      "id": "evt_8a9617877f",
+      "id": "evt_67675de9b0",
       "orderId": "ord_426e4a970d",
       "type": "delivery.offer.created",
       "message": "Delivery offer sent to Neha Joshi (1.66 km away).",
       "actorRole": "SYSTEM",
       "metadata": {
-        "offerId": "off_b31a17ced0ba",
+        "offerId": "off_a40c63bde4a9",
         "riderId": "rider_neha",
         "surgeMultiplier": 1,
         "batched": false
       },
-      "createdAt": "2026-12-26T18:23:26.934Z"
+      "createdAt": "2026-12-26T18:51:57.033Z"
+    },
+    {
+      "id": "evt_dc1c264d2e",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_a40c63bde4a9",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:52:27.034Z"
+    },
+    {
+      "id": "evt_f28c795d75",
+      "orderId": "ord_426e4a970d",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.5 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_fd2b873f6fb4",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:52:27.035Z"
     }
   ],
   "offers": [
@@ -2048,31 +3556,1075 @@
       "createdAt": "2026-12-26T18:22:56.931Z",
       "expiresAt": "2026-12-26T18:23:26.931Z",
       "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:23:26.933Z",
       "restaurantId": "rest_kuro_ramen",
       "attemptNumber": 23,
       "restaurantName": "Kuro Ramen House",
       "surgeMultiplier": 1,
       "pickupDistanceKm": 1.6,
       "estimatedEarnings": 63,
-      "deliveryDistanceKm": 1.65,
-      "respondedAt": "2026-12-26T18:23:26.933Z"
+      "deliveryDistanceKm": 1.65
     },
     {
-      "id": "off_b31a17ced0ba",
+      "id": "off_b4aa0de11751",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:23:26.933Z",
+      "expiresAt": "2026-12-26T18:23:56.933Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:23:56.935Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 24,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_13705571aa05",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:23:56.936Z",
+      "expiresAt": "2026-12-26T18:24:26.936Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:24:26.938Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 25,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_db75d4d702f9",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:24:26.938Z",
+      "expiresAt": "2026-12-26T18:24:56.938Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:24:56.939Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 26,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_71a88669bb7f",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:24:56.939Z",
+      "expiresAt": "2026-12-26T18:25:26.939Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:25:26.940Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 27,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_0b985a3754c0",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:25:26.940Z",
+      "expiresAt": "2026-12-26T18:25:56.940Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:25:56.942Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 28,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_cee8b3b09206",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:25:56.942Z",
+      "expiresAt": "2026-12-26T18:26:26.942Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:26:26.943Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 29,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_93898eca9873",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:26:26.944Z",
+      "expiresAt": "2026-12-26T18:26:56.944Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:26:56.945Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 30,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_30d16e20681c",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:26:56.945Z",
+      "expiresAt": "2026-12-26T18:27:26.945Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:27:26.947Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 31,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_745c994e77fa",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:27:26.947Z",
+      "expiresAt": "2026-12-26T18:27:56.947Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:27:56.948Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 32,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_a82d12e0136e",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:27:56.949Z",
+      "expiresAt": "2026-12-26T18:28:26.949Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:28:26.949Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 33,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_a6aa077a14a8",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:28:26.949Z",
+      "expiresAt": "2026-12-26T18:28:56.949Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:28:56.950Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 34,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_02ff24619923",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:28:56.950Z",
+      "expiresAt": "2026-12-26T18:29:26.950Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:29:26.952Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 35,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_427d70166015",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:29:26.952Z",
+      "expiresAt": "2026-12-26T18:29:56.952Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:29:56.953Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 36,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_bced37397e52",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:29:56.953Z",
+      "expiresAt": "2026-12-26T18:30:26.953Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:30:26.953Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 37,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_bae450007bd7",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:30:26.954Z",
+      "expiresAt": "2026-12-26T18:30:56.954Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:30:56.954Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 38,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_dc15a2db1f8d",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:30:56.955Z",
+      "expiresAt": "2026-12-26T18:31:26.955Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:31:26.955Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 39,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_b86c7267bf7b",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:31:26.955Z",
+      "expiresAt": "2026-12-26T18:31:56.955Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:31:56.957Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 40,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_7ad8821949e8",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:31:56.957Z",
+      "expiresAt": "2026-12-26T18:32:26.957Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:32:26.958Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 41,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_784fe122d743",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:32:26.958Z",
+      "expiresAt": "2026-12-26T18:32:56.958Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:32:56.959Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 42,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_3aaae1dd645c",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:32:56.959Z",
+      "expiresAt": "2026-12-26T18:33:26.959Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:33:26.960Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 43,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_9c33d400434f",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:33:26.960Z",
+      "expiresAt": "2026-12-26T18:33:56.960Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:33:56.962Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 44,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_eeecd2e61a14",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:33:56.962Z",
+      "expiresAt": "2026-12-26T18:34:26.962Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:34:26.964Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 45,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_bee4e9430117",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:34:26.964Z",
+      "expiresAt": "2026-12-26T18:34:56.964Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:34:56.965Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 46,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_038c81252e41",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:34:56.965Z",
+      "expiresAt": "2026-12-26T18:35:26.965Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:35:26.967Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 47,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_4030d8f5e943",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:35:26.967Z",
+      "expiresAt": "2026-12-26T18:35:56.967Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:35:56.969Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 48,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_833245bf374c",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:35:56.969Z",
+      "expiresAt": "2026-12-26T18:36:26.969Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:36:26.971Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 49,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_f883bc4432b0",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:36:26.971Z",
+      "expiresAt": "2026-12-26T18:36:56.971Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:36:56.973Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 50,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_6e4a64539570",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:36:56.974Z",
+      "expiresAt": "2026-12-26T18:37:26.974Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:37:26.975Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 51,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_c389424350f9",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:37:26.975Z",
+      "expiresAt": "2026-12-26T18:37:56.975Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:37:56.977Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 52,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_5f9633a33a76",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:37:56.977Z",
+      "expiresAt": "2026-12-26T18:38:26.977Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:38:26.978Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 53,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_903e04b0cf99",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:38:26.978Z",
+      "expiresAt": "2026-12-26T18:38:56.978Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:38:56.979Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 54,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_d735a273d2c4",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:38:56.981Z",
+      "expiresAt": "2026-12-26T18:39:26.981Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:39:26.982Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 55,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_0cdd05a1fe04",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:39:26.982Z",
+      "expiresAt": "2026-12-26T18:39:56.982Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:39:56.985Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 56,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_333d24923102",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:39:56.985Z",
+      "expiresAt": "2026-12-26T18:40:26.985Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:40:26.986Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 57,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_bc7b5fb95861",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:40:26.987Z",
+      "expiresAt": "2026-12-26T18:40:56.987Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:40:56.988Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 58,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_2182b4a7d855",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:40:56.989Z",
+      "expiresAt": "2026-12-26T18:41:26.989Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:41:26.991Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 59,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_768eea3ab57d",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:41:26.991Z",
+      "expiresAt": "2026-12-26T18:41:56.991Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:41:56.993Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 60,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_fc45f1ab67db",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:41:56.995Z",
+      "expiresAt": "2026-12-26T18:42:26.995Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:42:26.995Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 61,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_e5ff68844ada",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:42:26.995Z",
+      "expiresAt": "2026-12-26T18:42:56.995Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:42:56.996Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 62,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_ffccedf4e707",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:42:56.997Z",
+      "expiresAt": "2026-12-26T18:43:26.997Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:43:26.998Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 63,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_f00934ed2b83",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:43:26.999Z",
+      "expiresAt": "2026-12-26T18:43:56.999Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:43:57.000Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 64,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_1a6dcbb81814",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:43:57.001Z",
+      "expiresAt": "2026-12-26T18:44:27.001Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:44:27.002Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 65,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_cf24ef49b23c",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:44:27.003Z",
+      "expiresAt": "2026-12-26T18:44:57.003Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:44:57.005Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 66,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_c3b98df5219b",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:44:57.005Z",
+      "expiresAt": "2026-12-26T18:45:27.005Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:45:27.006Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 67,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_70729b8ce828",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:45:27.006Z",
+      "expiresAt": "2026-12-26T18:45:57.006Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:45:57.007Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 68,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_6a296f74e4b0",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:45:57.008Z",
+      "expiresAt": "2026-12-26T18:46:27.008Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:46:27.010Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 69,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_eefeaf2da40b",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:46:27.010Z",
+      "expiresAt": "2026-12-26T18:46:57.010Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:46:57.011Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 70,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_b93eb3b1a3b3",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:46:57.012Z",
+      "expiresAt": "2026-12-26T18:47:27.012Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:47:27.014Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 71,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_65a7a3608b66",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:47:27.014Z",
+      "expiresAt": "2026-12-26T18:47:57.014Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:47:57.015Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 72,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_dad66f76cc89",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:47:57.016Z",
+      "expiresAt": "2026-12-26T18:48:27.016Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:48:27.017Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 73,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_8f6fced6eca9",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:48:27.018Z",
+      "expiresAt": "2026-12-26T18:48:57.018Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:48:57.019Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 74,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_3210d2fa7a1f",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:48:57.020Z",
+      "expiresAt": "2026-12-26T18:49:27.020Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T18:49:27.023Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 75,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_3c87bf1414f5",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T18:49:27.024Z",
+      "expiresAt": "2026-12-26T18:49:57.024Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T18:49:57.024Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 76,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.5,
+      "estimatedEarnings": 62,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_1c681a3ce582",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T18:49:57.025Z",
+      "expiresAt": "2026-12-26T18:50:27.025Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T18:50:27.026Z",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 77,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.6,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65
+    },
+    {
+      "id": "off_1e1cc79d66fc",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_426e4a970d",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T18:50:27.026Z",
+      "expiresAt": "2026-12-26T18:50:57.026Z",
+      "riderName": "Neha Joshi",
+      "restaurantId": "rest_kuro_ramen",
+      "attemptNumber": 78,
+      "restaurantName": "Kuro Ramen House",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.66,
+      "estimatedEarnings": 63,
+      "deliveryDistanceKm": 1.65,
+      "respondedAt": "2026-12-26T18:50:57.027Z"
+    },
+    {
+      "id": "off_ee7fa13d8593",
+      "orderId": "ord_426e4a970d",
+      "restaurantId": "rest_kuro_ramen",
+      "restaurantName": "Kuro Ramen House",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.5,
+      "deliveryDistanceKm": 1.65,
+      "estimatedEarnings": 62,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 79,
+      "createdAt": "2026-12-26T18:50:57.029Z",
+      "expiresAt": "2026-12-26T18:51:27.029Z",
+      "respondedAt": "2026-12-26T18:51:27.030Z"
+    },
+    {
+      "id": "off_13cd6da8f1c9",
+      "orderId": "ord_426e4a970d",
+      "restaurantId": "rest_kuro_ramen",
+      "restaurantName": "Kuro Ramen House",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.6,
+      "deliveryDistanceKm": 1.65,
+      "estimatedEarnings": 63,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 80,
+      "createdAt": "2026-12-26T18:51:27.031Z",
+      "expiresAt": "2026-12-26T18:51:57.031Z",
+      "respondedAt": "2026-12-26T18:51:57.032Z"
+    },
+    {
+      "id": "off_a40c63bde4a9",
       "orderId": "ord_426e4a970d",
       "restaurantId": "rest_kuro_ramen",
       "restaurantName": "Kuro Ramen House",
       "riderId": "rider_neha",
       "riderName": "Neha Joshi",
-      "status": "PENDING",
+      "status": "EXPIRED",
       "pickupDistanceKm": 1.66,
       "deliveryDistanceKm": 1.65,
       "estimatedEarnings": 63,
       "surgeMultiplier": 1,
       "batched": false,
-      "attemptNumber": 24,
-      "createdAt": "2026-12-26T18:23:26.934Z",
-      "expiresAt": "2026-12-26T18:23:56.934Z"
+      "attemptNumber": 81,
+      "createdAt": "2026-12-26T18:51:57.033Z",
+      "expiresAt": "2026-12-26T18:52:27.033Z",
+      "respondedAt": "2026-12-26T18:52:27.034Z"
+    },
+    {
+      "id": "off_fd2b873f6fb4",
+      "orderId": "ord_426e4a970d",
+      "restaurantId": "rest_kuro_ramen",
+      "restaurantName": "Kuro Ramen House",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "PENDING",
+      "pickupDistanceKm": 1.5,
+      "deliveryDistanceKm": 1.65,
+      "estimatedEarnings": 62,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 82,
+      "createdAt": "2026-12-26T18:52:27.035Z",
+      "expiresAt": "2026-12-26T18:52:57.035Z"
     }
   ],
   "orders": [
@@ -2569,7 +5121,7 @@
         "lat": 26.239086,
         "lng": 73.027934
       },
-      "totalOffers": 436,
+      "totalOffers": 455,
       "vehicleType": "EV",
       "availability": "ONLINE",
       "earningsWeek": 4522,
@@ -2577,7 +5129,7 @@
       "vehicleNumber": "RJ-19-EV-4021",
       "acceptedOffers": 407,
       "activeOrderIds": [],
-      "lastLocationAt": "2026-12-26T18:23:11.321Z",
+      "lastLocationAt": "2026-12-26T18:50:50.908Z",
       "completedDeliveries": 421
     },
     {
@@ -2592,7 +5144,7 @@
         "lat": 26.2355,
         "lng": 73.0274
       },
-      "totalOffers": 307,
+      "totalOffers": 327,
       "vehicleType": "BIKE",
       "availability": "ONLINE",
       "earningsWeek": 3110,
@@ -2600,7 +5152,7 @@
       "vehicleNumber": "RJ-19-BK-8812",
       "acceptedOffers": 279,
       "activeOrderIds": [],
-      "lastLocationAt": "2026-12-26T18:23:11.321Z",
+      "lastLocationAt": "2026-12-26T18:50:50.908Z",
       "completedDeliveries": 292
     },
     {
@@ -2615,7 +5167,7 @@
         "lat": 26.2462,
         "lng": 73.0241
       },
-      "totalOffers": 554,
+      "totalOffers": 573,
       "vehicleType": "SCOOTER",
       "availability": "ONLINE",
       "earningsWeek": 5490,
@@ -2623,7 +5175,7 @@
       "vehicleNumber": "RJ-19-SC-2190",
       "acceptedOffers": 528,
       "activeOrderIds": [],
-      "lastLocationAt": "2026-12-26T18:23:11.321Z",
+      "lastLocationAt": "2026-12-26T18:50:50.908Z",
       "completedDeliveries": 534
     },
     {
@@ -3109,6 +5661,18 @@
       "imageUrl": "/src/assets/images/dish_indian_thali_1798138214784.jpg",
       "isTrending": false,
       "description": "",
+      "isAvailable": false,
+      "restaurantId": "rest_spice_route"
+    },
+    {
+      "id": "item_021cc0347e",
+      "name": "Paneer Role",
+      "isVeg": true,
+      "price": 320,
+      "category": "Signature Curries",
+      "imageUrl": "/src/assets/images/dish_sushi_platter_1798138217729.jpg",
+      "isTrending": false,
+      "description": "",
       "isAvailable": true,
       "restaurantId": "rest_spice_route"
     }
@@ -3279,14 +5843,11 @@
     {
       "status": "OFFERING",
       "orderId": "ord_426e4a970d",
-      "attempts": 24,
+      "attempts": 82,
       "createdAt": "2026-12-26T18:11:56.901Z",
-      "updatedAt": "2026-12-26T18:23:26.934Z",
-      "currentOfferId": "off_b31a17ced0ba",
-      "excludedRiderIds": [
-        "rider_kabir",
-        "rider_rohan"
-      ]
+      "updatedAt": "2026-12-26T18:52:27.035Z",
+      "currentOfferId": "off_fd2b873f6fb4",
+      "excludedRiderIds": []
     }
   ],
   "webhookEvents": [

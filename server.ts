@@ -965,6 +965,7 @@ async function createApp() {
       featuredDish: db.state.menuItems.find((m) => m.restaurantId === r.id && m.isTrending) ?? null,
     }));
 
+    res.setHeader('Cache-Control', 'no-store');
     res.json({ restaurants: enriched });
   });
 
@@ -980,6 +981,7 @@ async function createApp() {
           avgPrepMinutes: rest?.avgPrepMinutes ?? 20,
         };
       });
+    res.setHeader('Cache-Control', 'no-store');
     res.json({ dishes });
   });
 
@@ -993,6 +995,7 @@ async function createApp() {
     const reviews = db.state.reviews
       .filter((rev) => rev.restaurantId === rest.id)
       .sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+    res.setHeader('Cache-Control', 'no-store');
     res.json({ restaurant: rest, menu, reviews });
   });
 
