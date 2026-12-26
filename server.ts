@@ -21,6 +21,11 @@ import {
   verifyWebhookSignature,
 } from './shared/rules';
 import { formatIndianPhone, normalizeIndianPhone } from './shared/phone';
+import {
+  DEFAULT_DISH_IMAGE_URL,
+  isValidImageMagicBytes,
+  sanitizeMenuImageUrl,
+} from './shared/media';
 import type {
   DeliveryEvent,
   LatLng,
@@ -345,6 +350,12 @@ async function createApp() {
     }),
   );
 
+  // Dedicated higher JSON body limit strictly for verified dish image uploads
+  const uploadsDir = path.resolve(process.cwd(), 'public', 'uploads');
+  fs.mkdirSync(uploadsDir, { recursive: true });
+  app.use('/uploads', express.static(uploadsDir, { fallthrough: true, maxAge: '7d' }));
+  app.use('/api/uploads/image', express.json({ limit: '4mb' }));
+
   // Capture raw JSON body for exact HMAC-SHA256 webhook verification
   app.use(
     express.json({
@@ -356,6 +367,14 @@ async function createApp() {
       },
     }),
   );
+
+  const getOwnedRestaurantIds = (user: NonNullable<AuthenticatedRequest['user']>): Set<string> => {
+    const owned = new Set(
+      db.state.restaurants.filter((r) => r.ownerUserId === user.sub).map((r) => r.id),
+    );
+    if (user.restaurantId) owned.add(user.restaurantId);
+    return owned;
+  };
 
   // =========================================================================
   // Health & OpenAPI Docs
@@ -977,9 +996,49 @@ async function createApp() {
     res.json({ restaurant: rest, menu, reviews });
   });
 
+  app.post('/api/uploads/image', authenticate, requireRole('RESTAURANT', 'ADMIN'), rateLimit(30), (req: AuthenticatedRequest, res) => {
+    const parsed = z.object({ dataUrl: z.string().min(32).max(3_500_000) }).safeParse(req.body);
+    if (!parsed.success) {
+      res.status(400).json({ error: 'Please select a valid PNG, JPEG, or WebP image (max 2 MB).' });
+      return;
+    }
+
+    const match = /^data:(image\/(?:png|jpeg|webp));base64,([A-Za-z0-9+/=]+)$/.exec(
+      parsed.data.dataUrl.trim(),
+    );
+    if (!match) {
+      res.status(400).json({ error: 'Only PNG, JPEG, and WebP image files are supported.' });
+      return;
+    }
+
+    const mime = match[1];
+    const buffer = Buffer.from(match[2], 'base64');
+    if (buffer.length === 0 || buffer.length > 2 * 1024 * 1024) {
+      res.status(400).json({ error: 'Image file must be 2 MB or smaller.' });
+      return;
+    }
+
+    if (!isValidImageMagicBytes(buffer, mime)) {
+      res.status(400).json({ error: 'Uploaded file content does not match a valid image format.' });
+      return;
+    }
+
+    const ext = mime === 'image/png' ? 'png' : mime === 'image/webp' ? 'webp' : 'jpg';
+    const filename = `dish_${crypto.randomBytes(12).toString('hex')}.${ext}`;
+    const targetPath = path.resolve(uploadsDir, filename);
+    if (!targetPath.startsWith(uploadsDir + path.sep)) {
+      res.status(400).json({ error: 'Invalid upload path.' });
+      return;
+    }
+
+    fs.mkdirSync(uploadsDir, { recursive: true });
+    fs.writeFileSync(targetPath, buffer);
+    res.status(201).json({ url: `/uploads/${filename}` });
+  });
+
   app.patch('/api/restaurants/:id', authenticate, requireRole('RESTAURANT', 'ADMIN'), async (req: AuthenticatedRequest, res) => {
     const restId = req.params.id;
-    if (req.user!.role === 'RESTAURANT' && req.user!.restaurantId !== restId) {
+    if (req.user!.role === 'RESTAURANT' && !getOwnedRestaurantIds(req.user!).has(restId)) {
       res.status(403).json({ error: 'You can only update your own restaurant.' });
       return;
     }
@@ -1012,7 +1071,7 @@ async function createApp() {
 
   app.post('/api/restaurants/:id/menu', authenticate, requireRole('RESTAURANT', 'ADMIN'), async (req: AuthenticatedRequest, res) => {
     const restId = req.params.id;
-    if (req.user!.role === 'RESTAURANT' && req.user!.restaurantId !== restId) {
+    if (req.user!.role === 'RESTAURANT' && !getOwnedRestaurantIds(req.user!).has(restId)) {
       res.status(403).json({ error: 'Forbidden.' });
       return;
     }
@@ -1024,11 +1083,17 @@ async function createApp() {
         price: z.number().positive().max(20000),
         isVeg: z.boolean().default(true),
         isAvailable: z.boolean().default(true),
-        imageUrl: z.string().optional(),
+        imageUrl: z.string().max(500).optional(),
       })
       .safeParse(req.body);
     if (!parsed.success) {
       res.status(400).json({ error: 'Invalid menu item.', details: parsed.error.flatten() });
+      return;
+    }
+    const rawImg = parsed.data.imageUrl?.trim();
+    const safeImageUrl = rawImg ? sanitizeMenuImageUrl(rawImg) : DEFAULT_DISH_IMAGE_URL;
+    if (rawImg && !safeImageUrl) {
+      res.status(400).json({ error: 'Image URL must be an http(s) link or an uploaded/preset image path.' });
       return;
     }
     const item = await db.withTransaction((state) => {
@@ -1042,10 +1107,7 @@ async function createApp() {
         isVeg: parsed.data.isVeg,
         isAvailable: parsed.data.isAvailable,
         isTrending: false,
-        imageUrl:
-          parsed.data.imageUrl && parsed.data.imageUrl.startsWith('/')
-            ? parsed.data.imageUrl
-            : '/src/assets/images/dish_indian_thali_1798138214784.jpg',
+        imageUrl: safeImageUrl ?? DEFAULT_DISH_IMAGE_URL,
       };
       state.menuItems.push(newItem);
       return newItem;
@@ -1062,19 +1124,43 @@ async function createApp() {
         price: z.number().positive().max(20000).optional(),
         isVeg: z.boolean().optional(),
         isAvailable: z.boolean().optional(),
+        imageUrl: z.string().max(500).optional(),
       })
       .safeParse(req.body);
     if (!parsed.success) {
       res.status(400).json({ error: 'Invalid update payload.' });
       return;
     }
+
+    let nextImageUrl: string | undefined;
+    if (parsed.data.imageUrl !== undefined) {
+      const rawImg = parsed.data.imageUrl.trim();
+      if (!rawImg) {
+        nextImageUrl = DEFAULT_DISH_IMAGE_URL;
+      } else {
+        const sanitized = sanitizeMenuImageUrl(rawImg);
+        if (!sanitized) {
+          res.status(400).json({ error: 'Image URL must be an http(s) link or an uploaded/preset image path.' });
+          return;
+        }
+        nextImageUrl = sanitized;
+      }
+    }
+
+    const ownedIds = req.user!.role === 'RESTAURANT' ? getOwnedRestaurantIds(req.user!) : null;
     const updated = await db.withTransaction((state) => {
       const item = state.menuItems.find((m) => m.id === req.params.itemId);
       if (!item) return null;
-      if (req.user!.role === 'RESTAURANT' && item.restaurantId !== req.user!.restaurantId) {
+      if (ownedIds && !ownedIds.has(item.restaurantId)) {
         return 'FORBIDDEN' as const;
       }
-      Object.assign(item, parsed.data);
+      if (parsed.data.name !== undefined) item.name = parsed.data.name.trim();
+      if (parsed.data.category !== undefined) item.category = parsed.data.category.trim();
+      if (parsed.data.description !== undefined) item.description = parsed.data.description.trim();
+      if (parsed.data.price !== undefined) item.price = Math.round(parsed.data.price);
+      if (parsed.data.isVeg !== undefined) item.isVeg = parsed.data.isVeg;
+      if (parsed.data.isAvailable !== undefined) item.isAvailable = parsed.data.isAvailable;
+      if (nextImageUrl !== undefined) item.imageUrl = nextImageUrl;
       return { ...item };
     });
     if (updated === 'FORBIDDEN') {
@@ -1089,10 +1175,11 @@ async function createApp() {
   });
 
   app.delete('/api/menu/:itemId', authenticate, requireRole('RESTAURANT', 'ADMIN'), async (req: AuthenticatedRequest, res) => {
+    const ownedIds = req.user!.role === 'RESTAURANT' ? getOwnedRestaurantIds(req.user!) : null;
     const removed = await db.withTransaction((state) => {
       const idx = state.menuItems.findIndex((m) => m.id === req.params.itemId);
       if (idx === -1) return null;
-      if (req.user!.role === 'RESTAURANT' && state.menuItems[idx].restaurantId !== req.user!.restaurantId) {
+      if (ownedIds && !ownedIds.has(state.menuItems[idx].restaurantId)) {
         return 'FORBIDDEN' as const;
       }
       return state.menuItems.splice(idx, 1)[0];
@@ -1121,12 +1208,7 @@ async function createApp() {
     if (user.role === 'CUSTOMER') {
       list = list.filter((o) => o.customerId === user.sub);
     } else if (user.role === 'RESTAURANT') {
-      const ownedRestaurantIds = new Set(
-        db.state.restaurants
-          .filter((r) => r.ownerUserId === user.sub)
-          .map((r) => r.id),
-      );
-      if (user.restaurantId) ownedRestaurantIds.add(user.restaurantId);
+      const ownedRestaurantIds = getOwnedRestaurantIds(user);
       list = list.filter((o) => ownedRestaurantIds.has(o.restaurantId));
     } else if (user.role === 'RIDER') {
       list = list.filter((o) => o.assignedRiderId === user.riderId);
@@ -1137,6 +1219,121 @@ async function createApp() {
     }
     list.sort((a, b) => new Date(b.placedAt).getTime() - new Date(a.placedAt).getTime());
     res.json({ orders: list });
+  });
+
+  app.patch('/api/orders/:id/items', authenticate, requireRole('RESTAURANT', 'ADMIN'), async (req: AuthenticatedRequest, res) => {
+    const parsed = z
+      .object({
+        items: z
+          .array(
+            z.object({
+              menuItemId: z.string().min(1).max(100),
+              quantity: z.number().int().min(1).max(25),
+            }),
+          )
+          .min(1, 'Order must contain at least one menu item.')
+          .max(40),
+      })
+      .safeParse(req.body);
+
+    if (!parsed.success) {
+      res.status(400).json({ error: parsed.error.issues[0]?.message ?? 'Invalid order items payload.' });
+      return;
+    }
+
+    const ownedIds = req.user!.role === 'RESTAURANT' ? getOwnedRestaurantIds(req.user!) : null;
+    const result = await db.withTransaction((state) => {
+      const order = state.orders.find((o) => o.id === req.params.id);
+      if (!order) return { ok: false as const, status: 404, error: 'Order not found.' };
+      if (ownedIds && !ownedIds.has(order.restaurantId)) {
+        return { ok: false as const, status: 403, error: 'Forbidden.' };
+      }
+      if (order.status !== 'PLACED' && order.status !== 'ACCEPTED') {
+        return {
+          ok: false as const,
+          status: 409,
+          error: 'Order items can only be modified while the order is PLACED or ACCEPTED.',
+        };
+      }
+
+      // Deduplicate incoming menuItemIds by summing quantities
+      const qtyByItemId = new Map<string, number>();
+      for (const entry of parsed.data.items) {
+        qtyByItemId.set(entry.menuItemId, (qtyByItemId.get(entry.menuItemId) ?? 0) + entry.quantity);
+      }
+
+      const prevItemsById = new Map(order.items.map((it) => [it.menuItemId, it]));
+      const nextItems: OrderItem[] = [];
+
+      for (const [menuItemId, rawQty] of qtyByItemId.entries()) {
+        const quantity = Math.min(25, Math.max(1, rawQty));
+        const prevItem = prevItemsById.get(menuItemId);
+        const menuItem = state.menuItems.find(
+          (m) => m.id === menuItemId && m.restaurantId === order.restaurantId,
+        );
+        if (!prevItem && !menuItem) {
+          return {
+            ok: false as const,
+            status: 400,
+            error: `Menu item ${menuItemId} does not belong to ${order.restaurantName}.`,
+          };
+        }
+        const unitPrice = prevItem ? prevItem.unitPrice : menuItem!.price;
+        const name = prevItem ? prevItem.name : menuItem!.name;
+        nextItems.push({
+          menuItemId,
+          name,
+          quantity,
+          unitPrice,
+          selectedOptions: prevItem?.selectedOptions,
+          lineTotal: unitPrice * quantity,
+        });
+      }
+
+      const coupon = order.couponCode
+        ? state.coupons.find((c) => c.code === order.couponCode && c.active) ?? null
+        : null;
+      const totals = calculateOrderTotals(nextItems, { coupon });
+
+      order.items = nextItems;
+      order.subtotal = totals.subtotal;
+      order.tax = totals.tax;
+      order.deliveryFee = totals.deliveryFee;
+      order.discount = totals.discount;
+      order.total = totals.total;
+      order.updatedAt = new Date().toISOString();
+
+      const payment = state.payments.find((p) => p.orderId === order.id);
+      if (payment) {
+        payment.amount = order.total;
+        payment.updatedAt = order.updatedAt;
+      }
+
+      const summary = nextItems.map((i) => `${i.quantity}× ${i.name}`).join(', ');
+      state.events.push({
+        id: `evt_${crypto.randomBytes(5).toString('hex')}`,
+        orderId: order.id,
+        type: 'order.status.updated',
+        message: `Restaurant updated order items: ${summary} (total ₹${order.total}).`,
+        actorRole: req.user!.role,
+        metadata: { actorId: req.user!.sub },
+        createdAt: order.updatedAt,
+      });
+
+      return { ok: true as const, order: { ...order } };
+    });
+
+    if (!result.ok) {
+      res.status(result.status).json({ error: result.error });
+      return;
+    }
+
+    publishEvent(
+      'order.status.updated',
+      { orderId: result.order.id, status: result.order.status, order: result.order },
+      [`order:${result.order.id}`, `restaurant:${result.order.restaurantId}`],
+    );
+    res.json({ order: result.order });
   });
 
   app.post('/api/orders', optionalAuth, async (req: AuthenticatedRequest, res) => {

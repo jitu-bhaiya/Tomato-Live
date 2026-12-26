@@ -20,6 +20,7 @@ import {
   normalizeIndianPhone,
   sanitizeIndianPhoneInput,
 } from './phone';
+import { isValidImageMagicBytes, sanitizeMenuImageUrl } from './media';
 import type { Coupon, LatLng, Order, RiderProfile } from './types';
 
 test('order state machine allows legal transitions and rejects invalid jumps', () => {
@@ -342,3 +343,29 @@ test('phone normalization and paste sanitization handle +91, leading 0, and form
   assert.equal(sanitizeIndianPhoneInput('098290-11223'), '9829011223');
   assert.equal(sanitizeIndianPhoneInput('98290abc11223'), '9829011223');
 });
+
+test('menu image sanitizer permits safe local/http URLs and blocks unsafe schemes or traversal', () => {
+  assert.equal(
+    sanitizeMenuImageUrl('/src/assets/images/dish_indian_thali_1798138214784.jpg'),
+    '/src/assets/images/dish_indian_thali_1798138214784.jpg',
+  );
+  assert.equal(sanitizeMenuImageUrl('/uploads/abc123.webp'), '/uploads/abc123.webp');
+  assert.equal(
+    sanitizeMenuImageUrl('https://images.example.com/butter-chicken.jpg'),
+    'https://images.example.com/butter-chicken.jpg',
+  );
+  assert.equal(sanitizeMenuImageUrl('javascript:alert(1)'), null);
+  assert.equal(sanitizeMenuImageUrl('data:image/svg+xml;base64,PHN2Zz4='), null);
+  assert.equal(sanitizeMenuImageUrl('/uploads/../server.ts'), null);
+  assert.equal(sanitizeMenuImageUrl('//evil.example.com/x.png'), null);
+  assert.equal(sanitizeMenuImageUrl(''), null);
+
+  const png = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 0]);
+  const jpg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0]);
+  const webp = Buffer.concat([Buffer.from('RIFF'), Buffer.alloc(4), Buffer.from('WEBP')]);
+  assert.equal(isValidImageMagicBytes(png, 'image/png'), true);
+  assert.equal(isValidImageMagicBytes(jpg, 'image/jpeg'), true);
+  assert.equal(isValidImageMagicBytes(webp, 'image/webp'), true);
+  assert.equal(isValidImageMagicBytes(Buffer.from('not an image at all'), 'image/png'), false);
+});
+
