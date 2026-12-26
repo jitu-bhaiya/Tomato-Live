@@ -273,6 +273,524 @@
       },
       "actorRole": "SYSTEM",
       "createdAt": "2026-12-26T16:39:17.440Z"
+    },
+    {
+      "id": "evt_a19ddb5629",
+      "type": "order.status.updated",
+      "message": "Order placed at Spice Route Kitchen for ₹395.",
+      "orderId": "ord_fed9947f13",
+      "actorRole": "CUSTOMER",
+      "createdAt": "2026-12-26T17:20:07.162Z"
+    },
+    {
+      "id": "evt_352333ab22",
+      "type": "order.status.updated",
+      "message": "Spice Route Kitchen accepted the order (est. 18 min prep).",
+      "orderId": "ord_fed9947f13",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T17:20:16.472Z"
+    },
+    {
+      "id": "evt_6fc3462ba9",
+      "type": "delivery.completed",
+      "message": "Order delivered successfully to 21 Shastri Nagar, Near Central Park, Jodhpur.",
+      "orderId": "ord_live_101",
+      "actorRole": "RIDER",
+      "createdAt": "2026-12-26T17:20:22.548Z"
+    },
+    {
+      "id": "evt_87f56019f0",
+      "type": "order.status.updated",
+      "message": "Order placed at Forno Bellini for ₹1032.",
+      "orderId": "ord_22846122cf",
+      "actorRole": "CUSTOMER",
+      "createdAt": "2026-12-26T17:38:23.908Z"
+    },
+    {
+      "id": "evt_10ee0e898a",
+      "type": "order.status.updated",
+      "message": "Spice Route Kitchen marked the order READY. Dispatching nearest available rider.",
+      "orderId": "ord_fed9947f13",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T17:38:31.023Z"
+    },
+    {
+      "id": "evt_9d25c025c8",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_77aeec62e7d5",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:38:31.024Z"
+    },
+    {
+      "id": "evt_11ebabbfa2",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "offerId": "off_77aeec62e7d5",
+        "riderId": "rider_neha"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:39:01.025Z"
+    },
+    {
+      "id": "evt_5f2d7cb63e",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_435196d95ac8",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:39:01.025Z"
+    },
+    {
+      "id": "evt_759def387d",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "offerId": "off_435196d95ac8",
+        "riderId": "rider_rohan"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:39:31.025Z"
+    },
+    {
+      "id": "evt_30f5f69514",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "batched": false,
+        "offerId": "off_87664545b01d",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:39:31.025Z"
+    },
+    {
+      "id": "evt_b38a82868b",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "orderId": "ord_fed9947f13",
+      "metadata": {
+        "offerId": "off_87664545b01d",
+        "riderId": "rider_kabir"
+      },
+      "actorRole": "SYSTEM",
+      "createdAt": "2026-12-26T17:40:01.026Z"
+    },
+    {
+      "id": "evt_62db794221",
+      "type": "order.status.updated",
+      "message": "Order placed at Forno Bellini for ₹1617.",
+      "orderId": "ord_f8b9e24d9e",
+      "actorRole": "RESTAURANT",
+      "createdAt": "2026-12-26T17:41:16.902Z"
+    },
+    {
+      "id": "evt_cc55384536",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_e9085116e19d",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:02:43.421Z"
+    },
+    {
+      "id": "evt_9aa76fa81a",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_106ff7bdbd11",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:02:43.422Z"
+    },
+    {
+      "id": "evt_f9207c084a",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_e9085116e19d",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:03:13.423Z"
+    },
+    {
+      "id": "evt_8ddfeaecdf",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_1bb1b40d3e9b",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:03:13.426Z"
+    },
+    {
+      "id": "evt_7b23f52423",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_106ff7bdbd11",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:03:13.426Z"
+    },
+    {
+      "id": "evt_6bbc3ba051",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_0ed00ae67ec0",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:03:13.426Z"
+    },
+    {
+      "id": "evt_d241299687",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_1bb1b40d3e9b",
+        "riderId": "rider_rohan"
+      },
+      "createdAt": "2026-12-26T18:03:43.427Z"
+    },
+    {
+      "id": "evt_e03183cf2c",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_860c9d7b5e8e",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:03:43.427Z"
+    },
+    {
+      "id": "evt_f46f41d19c",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_0ed00ae67ec0",
+        "riderId": "rider_rohan"
+      },
+      "createdAt": "2026-12-26T18:03:43.428Z"
+    },
+    {
+      "id": "evt_6248efa8a1",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_6f14f38a77be",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:03:43.428Z"
+    },
+    {
+      "id": "evt_f88b11fa62",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_860c9d7b5e8e",
+        "riderId": "rider_kabir"
+      },
+      "createdAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "evt_75782f102e",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_72c35a5a9608",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "evt_e5fa4b1ea6",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_6f14f38a77be",
+        "riderId": "rider_kabir"
+      },
+      "createdAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "evt_93cc939c85",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_8adc9f155c32",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "evt_584cde77c1",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_72c35a5a9608",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:04:43.431Z"
+    },
+    {
+      "id": "evt_d0e1c8d780",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_605715ca7f46",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:04:43.431Z"
+    },
+    {
+      "id": "evt_491ec2ed22",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_8adc9f155c32",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:04:43.431Z"
+    },
+    {
+      "id": "evt_0f74fe1da3",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_22c14cc08268",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:04:43.432Z"
+    },
+    {
+      "id": "evt_75e69db8f9",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_605715ca7f46",
+        "riderId": "rider_rohan"
+      },
+      "createdAt": "2026-12-26T18:05:13.432Z"
+    },
+    {
+      "id": "evt_4a61e5964c",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_0dfac319022f",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:05:13.432Z"
+    },
+    {
+      "id": "evt_b5efeafc3e",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Rohan Sharma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_22c14cc08268",
+        "riderId": "rider_rohan"
+      },
+      "createdAt": "2026-12-26T18:05:13.433Z"
+    },
+    {
+      "id": "evt_fdb92b1f1e",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Kabir Verma (1.43 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_f7e46f208450",
+        "riderId": "rider_kabir",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:05:13.433Z"
+    },
+    {
+      "id": "evt_a5137df968",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_0dfac319022f",
+        "riderId": "rider_kabir"
+      },
+      "createdAt": "2026-12-26T18:05:43.434Z"
+    },
+    {
+      "id": "evt_ffeca790e4",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_cfba908c8362",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:05:43.434Z"
+    },
+    {
+      "id": "evt_43c1b10306",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Kabir Verma expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_f7e46f208450",
+        "riderId": "rider_kabir"
+      },
+      "createdAt": "2026-12-26T18:05:43.434Z"
+    },
+    {
+      "id": "evt_81c5f05e89",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Neha Joshi (0.76 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_80472337eebb",
+        "riderId": "rider_neha",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:05:43.434Z"
+    },
+    {
+      "id": "evt_fdc21f57c0",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_cfba908c8362",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:06:13.434Z"
+    },
+    {
+      "id": "evt_794b710e63",
+      "orderId": "ord_5821da383f",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_9b8cca22e2b5",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:06:13.435Z"
+    },
+    {
+      "id": "evt_1d5560de2d",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.expired",
+      "message": "Offer to Neha Joshi expired after timeout. Reassigning to next nearest rider.",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_80472337eebb",
+        "riderId": "rider_neha"
+      },
+      "createdAt": "2026-12-26T18:06:13.435Z"
+    },
+    {
+      "id": "evt_0184af3cad",
+      "orderId": "ord_fed9947f13",
+      "type": "delivery.offer.created",
+      "message": "Delivery offer sent to Rohan Sharma (1.25 km away).",
+      "actorRole": "SYSTEM",
+      "metadata": {
+        "offerId": "off_f6c5bc01ea90",
+        "riderId": "rider_rohan",
+        "surgeMultiplier": 1,
+        "batched": false
+      },
+      "createdAt": "2026-12-26T18:06:13.435Z"
     }
   ],
   "offers": [
@@ -330,6 +848,346 @@
       "pickupDistanceKm": 1.43,
       "estimatedEarnings": 58,
       "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_77aeec62e7d5",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_fed9947f13",
+      "riderId": "rider_neha",
+      "createdAt": "2026-12-26T17:38:31.024Z",
+      "expiresAt": "2026-12-26T17:39:01.024Z",
+      "riderName": "Neha Joshi",
+      "respondedAt": "2026-12-26T17:39:01.025Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 1,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 0.76,
+      "estimatedEarnings": 54,
+      "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_435196d95ac8",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_fed9947f13",
+      "riderId": "rider_rohan",
+      "createdAt": "2026-12-26T17:39:01.025Z",
+      "expiresAt": "2026-12-26T17:39:31.025Z",
+      "riderName": "Rohan Sharma",
+      "respondedAt": "2026-12-26T17:39:31.025Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 2,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.25,
+      "estimatedEarnings": 57,
+      "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_87664545b01d",
+      "status": "EXPIRED",
+      "batched": false,
+      "orderId": "ord_fed9947f13",
+      "riderId": "rider_kabir",
+      "createdAt": "2026-12-26T17:39:31.025Z",
+      "expiresAt": "2026-12-26T17:40:01.025Z",
+      "riderName": "Kabir Verma",
+      "respondedAt": "2026-12-26T17:40:01.026Z",
+      "restaurantId": "rest_spice_route",
+      "attemptNumber": 3,
+      "restaurantName": "Spice Route Kitchen",
+      "surgeMultiplier": 1,
+      "pickupDistanceKm": 1.43,
+      "estimatedEarnings": 58,
+      "deliveryDistanceKm": 1.31
+    },
+    {
+      "id": "off_e9085116e19d",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 4,
+      "createdAt": "2026-12-26T18:02:43.421Z",
+      "expiresAt": "2026-12-26T18:03:13.421Z",
+      "respondedAt": "2026-12-26T18:03:13.423Z"
+    },
+    {
+      "id": "off_106ff7bdbd11",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 4,
+      "createdAt": "2026-12-26T18:02:43.422Z",
+      "expiresAt": "2026-12-26T18:03:13.422Z",
+      "respondedAt": "2026-12-26T18:03:13.426Z"
+    },
+    {
+      "id": "off_1bb1b40d3e9b",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 5,
+      "createdAt": "2026-12-26T18:03:13.426Z",
+      "expiresAt": "2026-12-26T18:03:43.426Z",
+      "respondedAt": "2026-12-26T18:03:43.427Z"
+    },
+    {
+      "id": "off_0ed00ae67ec0",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 5,
+      "createdAt": "2026-12-26T18:03:13.426Z",
+      "expiresAt": "2026-12-26T18:03:43.426Z",
+      "respondedAt": "2026-12-26T18:03:43.428Z"
+    },
+    {
+      "id": "off_860c9d7b5e8e",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.43,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 58,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 6,
+      "createdAt": "2026-12-26T18:03:43.427Z",
+      "expiresAt": "2026-12-26T18:04:13.427Z",
+      "respondedAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "off_6f14f38a77be",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.43,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 58,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 6,
+      "createdAt": "2026-12-26T18:03:43.428Z",
+      "expiresAt": "2026-12-26T18:04:13.428Z",
+      "respondedAt": "2026-12-26T18:04:13.430Z"
+    },
+    {
+      "id": "off_72c35a5a9608",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 7,
+      "createdAt": "2026-12-26T18:04:13.430Z",
+      "expiresAt": "2026-12-26T18:04:43.430Z",
+      "respondedAt": "2026-12-26T18:04:43.431Z"
+    },
+    {
+      "id": "off_8adc9f155c32",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 7,
+      "createdAt": "2026-12-26T18:04:13.430Z",
+      "expiresAt": "2026-12-26T18:04:43.430Z",
+      "respondedAt": "2026-12-26T18:04:43.431Z"
+    },
+    {
+      "id": "off_605715ca7f46",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 8,
+      "createdAt": "2026-12-26T18:04:43.431Z",
+      "expiresAt": "2026-12-26T18:05:13.431Z",
+      "respondedAt": "2026-12-26T18:05:13.432Z"
+    },
+    {
+      "id": "off_22c14cc08268",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 8,
+      "createdAt": "2026-12-26T18:04:43.432Z",
+      "expiresAt": "2026-12-26T18:05:13.432Z",
+      "respondedAt": "2026-12-26T18:05:13.432Z"
+    },
+    {
+      "id": "off_0dfac319022f",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.43,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 58,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 9,
+      "createdAt": "2026-12-26T18:05:13.432Z",
+      "expiresAt": "2026-12-26T18:05:43.432Z",
+      "respondedAt": "2026-12-26T18:05:43.433Z"
+    },
+    {
+      "id": "off_f7e46f208450",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_kabir",
+      "riderName": "Kabir Verma",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 1.43,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 58,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 9,
+      "createdAt": "2026-12-26T18:05:13.433Z",
+      "expiresAt": "2026-12-26T18:05:43.433Z",
+      "respondedAt": "2026-12-26T18:05:43.434Z"
+    },
+    {
+      "id": "off_cfba908c8362",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 10,
+      "createdAt": "2026-12-26T18:05:43.434Z",
+      "expiresAt": "2026-12-26T18:06:13.434Z",
+      "respondedAt": "2026-12-26T18:06:13.434Z"
+    },
+    {
+      "id": "off_80472337eebb",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_neha",
+      "riderName": "Neha Joshi",
+      "status": "EXPIRED",
+      "pickupDistanceKm": 0.76,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 54,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 10,
+      "createdAt": "2026-12-26T18:05:43.434Z",
+      "expiresAt": "2026-12-26T18:06:13.434Z",
+      "respondedAt": "2026-12-26T18:06:13.435Z"
+    },
+    {
+      "id": "off_9b8cca22e2b5",
+      "orderId": "ord_5821da383f",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "PENDING",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 11,
+      "createdAt": "2026-12-26T18:06:13.435Z",
+      "expiresAt": "2026-12-26T18:06:43.435Z"
+    },
+    {
+      "id": "off_f6c5bc01ea90",
+      "orderId": "ord_fed9947f13",
+      "restaurantId": "rest_spice_route",
+      "restaurantName": "Spice Route Kitchen",
+      "riderId": "rider_rohan",
+      "riderName": "Rohan Sharma",
+      "status": "PENDING",
+      "pickupDistanceKm": 1.25,
+      "deliveryDistanceKm": 1.31,
+      "estimatedEarnings": 57,
+      "surgeMultiplier": 1,
+      "batched": false,
+      "attemptNumber": 11,
+      "createdAt": "2026-12-26T18:06:13.435Z",
+      "expiresAt": "2026-12-26T18:06:43.435Z"
     }
   ],
   "orders": [
@@ -357,18 +1215,19 @@
         }
       ],
       "total": 559,
-      "status": "PICKED_UP",
+      "status": "DELIVERED",
       "readyAt": "2026-12-26T13:29:34.827Z",
       "discount": 50,
       "placedAt": "2026-12-26T13:15:34.827Z",
       "subtotal": 580,
-      "delayNote": "Order is progressing on schedule.",
-      "updatedAt": "2026-12-26T13:36:34.827Z",
+      "delayNote": "Order delivered.",
+      "updatedAt": "2026-12-26T17:20:22.548Z",
       "acceptedAt": "2026-12-26T13:17:34.827Z",
       "couponCode": "TOMATO50",
       "customerId": "usr_customer_1",
       "pickedUpAt": "2026-12-26T13:32:34.827Z",
       "delayReason": "NONE",
+      "deliveredAt": "2026-12-26T17:20:22.548Z",
       "deliveryFee": 0,
       "customerName": "Aarav Mehta",
       "restaurantId": "rest_spice_route",
@@ -571,7 +1430,7 @@
       "placedAt": "2026-12-26T16:09:04.898Z",
       "subtotal": 770,
       "delayNote": "All nearby riders are currently busy. Searching again automatically.",
-      "updatedAt": "2026-12-26T17:03:57.461Z",
+      "updatedAt": "2026-12-26T18:02:41.943Z",
       "acceptedAt": "2026-12-26T16:37:44.482Z",
       "customerId": "usr_customer_1",
       "delayReason": "RIDER_AVAILABILITY",
@@ -629,6 +1488,142 @@
         "lng": 73.0285
       },
       "specialInstructions": "Jitu"
+    },
+    {
+      "id": "ord_fed9947f13",
+      "tax": 20,
+      "items": [
+        {
+          "name": "Blistered Garlic Naan (Set of 2)",
+          "quantity": 3,
+          "lineTotal": 390,
+          "unitPrice": 130,
+          "menuItemId": "item_garlic_naan"
+        }
+      ],
+      "total": 395,
+      "status": "READY",
+      "readyAt": "2026-12-26T17:38:31.023Z",
+      "discount": 50,
+      "placedAt": "2026-12-26T17:20:07.162Z",
+      "subtotal": 390,
+      "delayNote": "All nearby riders are currently busy. Searching again automatically.",
+      "updatedAt": "2026-12-26T18:02:37.226Z",
+      "acceptedAt": "2026-12-26T17:20:16.472Z",
+      "couponCode": "TOMATO50",
+      "customerId": "usr_customer_1",
+      "delayReason": "RIDER_AVAILABILITY",
+      "deliveryFee": 35,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_spice_route",
+      "paymentMethod": "COD",
+      "paymentStatus": "PENDING",
+      "idempotencyKey": "ui_usr_customer_1_1798305607177",
+      "restaurantName": "Spice Route Kitchen",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 18,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "specialInstructions": "Jitu"
+    },
+    {
+      "id": "ord_22846122cf",
+      "tax": 52,
+      "items": [
+        {
+          "name": "Calabrian Diavola",
+          "quantity": 1,
+          "lineTotal": 540,
+          "unitPrice": 540,
+          "menuItemId": "item_diavola"
+        },
+        {
+          "name": "Black Truffle Butter Gnocchi",
+          "quantity": 1,
+          "lineTotal": 490,
+          "unitPrice": 490,
+          "menuItemId": "item_truffle_gnocchi"
+        }
+      ],
+      "total": 1032,
+      "status": "PLACED",
+      "discount": 50,
+      "placedAt": "2026-12-26T17:38:23.908Z",
+      "subtotal": 1030,
+      "delayNote": "Order placed and awaiting confirmation.",
+      "updatedAt": "2026-12-26T17:38:23.908Z",
+      "couponCode": "TOMATO50",
+      "customerId": "usr_customer_1",
+      "delayReason": "NONE",
+      "deliveryFee": 0,
+      "customerName": "Aarav Mehta",
+      "restaurantId": "rest_forno_bellini",
+      "paymentMethod": "COD",
+      "paymentStatus": "PENDING",
+      "idempotencyKey": "ui_usr_customer_1_1798306703910",
+      "restaurantName": "Forno Bellini",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 15,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      },
+      "specialInstructions": "Jitu"
+    },
+    {
+      "id": "ord_f8b9e24d9e",
+      "tax": 77,
+      "items": [
+        {
+          "name": "Margherita DOP",
+          "quantity": 1,
+          "lineTotal": 510,
+          "unitPrice": 510,
+          "menuItemId": "item_margherita",
+          "selectedOptions": [
+            "10\" Classic",
+            "Roasted Garlic & Chili"
+          ]
+        },
+        {
+          "name": "Calabrian Diavola",
+          "quantity": 1,
+          "lineTotal": 540,
+          "unitPrice": 540,
+          "menuItemId": "item_diavola"
+        },
+        {
+          "name": "Black Truffle Butter Gnocchi",
+          "quantity": 1,
+          "lineTotal": 490,
+          "unitPrice": 490,
+          "menuItemId": "item_truffle_gnocchi"
+        }
+      ],
+      "total": 1617,
+      "status": "PLACED",
+      "discount": 0,
+      "placedAt": "2026-12-26T17:41:16.902Z",
+      "subtotal": 1540,
+      "delayNote": "Order placed and awaiting confirmation.",
+      "updatedAt": "2026-12-26T17:41:16.902Z",
+      "customerId": "usr_rest_1",
+      "delayReason": "NONE",
+      "deliveryFee": 0,
+      "customerName": "Chef Vikram Singh",
+      "restaurantId": "rest_forno_bellini",
+      "paymentMethod": "COD",
+      "paymentStatus": "PENDING",
+      "idempotencyKey": "ui_usr_rest_1_1798306876911",
+      "restaurantName": "Forno Bellini",
+      "deliveryAddress": "21 Shastri Nagar, Near Central Park, Jodhpur",
+      "prepTimeMinutes": 15,
+      "deliveryLocation": {
+        "lat": 26.2389,
+        "lng": 73.0285
+      }
     }
   ],
   "riders": [
@@ -644,18 +1639,16 @@
         "lat": 26.239086,
         "lng": 73.027934
       },
-      "totalOffers": 423,
+      "totalOffers": 430,
       "vehicleType": "EV",
       "availability": "ONLINE",
-      "earningsWeek": 4280,
-      "earningsToday": 640,
+      "earningsWeek": 4359,
+      "earningsToday": 719,
       "vehicleNumber": "RJ-19-EV-4021",
       "acceptedOffers": 405,
-      "activeOrderIds": [
-        "ord_live_101"
-      ],
-      "lastLocationAt": "2026-12-26T17:03:51.372Z",
-      "completedDeliveries": 418
+      "activeOrderIds": [],
+      "lastLocationAt": "2026-12-26T18:02:43.352Z",
+      "completedDeliveries": 419
     },
     {
       "id": "rider_kabir",
@@ -669,7 +1662,7 @@
         "lat": 26.2355,
         "lng": 73.0274
       },
-      "totalOffers": 296,
+      "totalOffers": 301,
       "vehicleType": "BIKE",
       "availability": "ONLINE",
       "earningsWeek": 3110,
@@ -677,7 +1670,7 @@
       "vehicleNumber": "RJ-19-BK-8812",
       "acceptedOffers": 279,
       "activeOrderIds": [],
-      "lastLocationAt": "2026-12-26T17:03:51.372Z",
+      "lastLocationAt": "2026-12-26T18:02:43.352Z",
       "completedDeliveries": 292
     },
     {
@@ -692,7 +1685,7 @@
         "lat": 26.2462,
         "lng": 73.0241
       },
-      "totalOffers": 541,
+      "totalOffers": 548,
       "vehicleType": "SCOOTER",
       "availability": "ONLINE",
       "earningsWeek": 5490,
@@ -700,7 +1693,7 @@
       "vehicleNumber": "RJ-19-SC-2190",
       "acceptedOffers": 528,
       "activeOrderIds": [],
-      "lastLocationAt": "2026-12-26T17:03:51.372Z",
+      "lastLocationAt": "2026-12-26T18:02:43.352Z",
       "completedDeliveries": 534
     },
     {
@@ -732,7 +1725,7 @@
       "code": "TOMATO50",
       "active": true,
       "minOrder": 299,
-      "usageCount": 342,
+      "usageCount": 344,
       "description": "Flat ₹50 off on orders above ₹299",
       "maxDiscount": 50,
       "discountType": "FLAT",
@@ -862,6 +1855,39 @@
       "createdAt": "2026-12-26T16:18:03.726Z",
       "updatedAt": "2026-12-26T16:18:03.726Z",
       "providerRef": "init_ord_dc9b07df91"
+    },
+    {
+      "id": "pay_421b35e4a3",
+      "amount": 395,
+      "method": "COD",
+      "status": "PENDING",
+      "orderId": "ord_fed9947f13",
+      "currency": "INR",
+      "createdAt": "2026-12-26T17:20:07.162Z",
+      "updatedAt": "2026-12-26T17:20:07.162Z",
+      "providerRef": "init_ord_fed9947f13"
+    },
+    {
+      "id": "pay_54c59cdee1",
+      "amount": 1032,
+      "method": "COD",
+      "status": "PENDING",
+      "orderId": "ord_22846122cf",
+      "currency": "INR",
+      "createdAt": "2026-12-26T17:38:23.908Z",
+      "updatedAt": "2026-12-26T17:38:23.908Z",
+      "providerRef": "init_ord_22846122cf"
+    },
+    {
+      "id": "pay_8a2b627ea9",
+      "amount": 1617,
+      "method": "COD",
+      "status": "PENDING",
+      "orderId": "ord_f8b9e24d9e",
+      "currency": "INR",
+      "createdAt": "2026-12-26T17:41:16.902Z",
+      "updatedAt": "2026-12-26T17:41:16.902Z",
+      "providerRef": "init_ord_f8b9e24d9e"
     }
   ],
   "menuItems": [
@@ -1276,18 +2302,26 @@
       "excludedRiderIds": []
     },
     {
-      "status": "RETRYING",
+      "status": "OFFERING",
       "orderId": "ord_5821da383f",
-      "attempts": 3,
+      "attempts": 11,
       "createdAt": "2026-12-26T16:37:47.435Z",
-      "lastError": "No eligible available riders within range or below capacity.",
-      "updatedAt": "2026-12-26T17:03:57.461Z",
-      "nextRetryAt": "2026-12-26T17:04:03.461Z",
+      "updatedAt": "2026-12-26T18:06:13.435Z",
       "excludedRiderIds": [
-        "rider_neha",
-        "rider_rohan",
-        "rider_kabir"
-      ]
+        "rider_neha"
+      ],
+      "currentOfferId": "off_9b8cca22e2b5"
+    },
+    {
+      "status": "OFFERING",
+      "orderId": "ord_fed9947f13",
+      "attempts": 11,
+      "createdAt": "2026-12-26T17:38:31.023Z",
+      "updatedAt": "2026-12-26T18:06:13.435Z",
+      "excludedRiderIds": [
+        "rider_neha"
+      ],
+      "currentOfferId": "off_f6c5bc01ea90"
     }
   ],
   "webhookEvents": [
@@ -1299,7 +2333,10 @@
     }
   ],
   "idempotencyKeys": {
+    "ui_usr_rest_1_1798306876911": "ord_f8b9e24d9e",
     "ui_usr_customer_1_1798301344916": "ord_5821da383f",
+    "ui_usr_customer_1_1798305607177": "ord_fed9947f13",
+    "ui_usr_customer_1_1798306703910": "ord_22846122cf",
     "ui_usr_fc6f4132054c_1798301883723": "ord_dc9b07df91"
   },
   "orderAssignments": {

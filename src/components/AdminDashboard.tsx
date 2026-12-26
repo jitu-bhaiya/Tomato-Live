@@ -221,24 +221,43 @@ export function AdminDashboard({ onToast }: AdminDashboardProps) {
 
       {/* KPI Strip */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 my-6">
-        {[
-          { label: 'Total orders', value: String(data.kpis.totalOrders) },
-          { label: 'Verified revenue', value: formatCurrency(data.kpis.revenue) },
-          { label: 'Active riders', value: `${data.kpis.activeRiders} / ${data.riders.length}` },
-          { label: 'Pending deliveries', value: String(data.kpis.pendingDeliveries) },
-          { label: 'Active customers', value: String(data.kpis.activeCustomers) },
-          { label: 'Open restaurants', value: String(data.kpis.activeRestaurants) },
-          { label: 'Avg delivery time', value: `${data.kpis.avgDeliveryMinutes} min` },
-          { label: 'Cancellation rate', value: `${data.kpis.cancellationRate}%` },
-        ].map((kpi) => (
-          <div
-            key={kpi.label}
-            className="rounded-2xl bg-white dark:bg-[#16181C] border border-neutral-200 dark:border-neutral-800 p-4"
-          >
-            <div className="text-xs text-neutral-500">{kpi.label}</div>
-            <div className="font-mono tabular-nums text-2xl font-bold mt-1">{kpi.value}</div>
-          </div>
-        ))}
+        {(
+          [
+            { label: 'Total orders', value: String(data.kpis.totalOrders), targetTab: 'orders' },
+            { label: 'Verified revenue', value: formatCurrency(data.kpis.revenue), targetTab: 'orders' },
+            { label: 'Active riders', value: `${data.kpis.activeRiders} / ${data.riders.length}`, targetTab: 'dispatch' },
+            { label: 'Pending deliveries', value: String(data.kpis.pendingDeliveries), targetTab: 'orders' },
+            { label: 'Active customers', value: String(data.kpis.activeCustomers), targetTab: 'entities' },
+            { label: 'Open restaurants', value: String(data.kpis.activeRestaurants), targetTab: 'entities' },
+            { label: 'Avg delivery time', value: `${data.kpis.avgDeliveryMinutes} min` },
+            { label: 'Cancellation rate', value: `${data.kpis.cancellationRate}%` },
+          ] as Array<{ label: string; value: string; targetTab?: typeof tab }>
+        ).map((kpi) => {
+          const baseClass =
+            'rounded-2xl bg-white dark:bg-[#16181C] border border-neutral-200 dark:border-neutral-800 p-4 text-left';
+          if (kpi.targetTab) {
+            return (
+              <button
+                key={kpi.label}
+                type="button"
+                onClick={() => setTab(kpi.targetTab!)}
+                className={`${baseClass} hover:border-[#E94B3C]/60 transition-colors cursor-pointer`}
+              >
+                <div className="text-xs text-neutral-500 flex items-center justify-between">
+                  <span>{kpi.label}</span>
+                  <span className="text-[10px] text-[#E94B3C] font-medium">View →</span>
+                </div>
+                <div className="font-mono tabular-nums text-2xl font-bold mt-1">{kpi.value}</div>
+              </button>
+            );
+          }
+          return (
+            <div key={kpi.label} className={baseClass}>
+              <div className="text-xs text-neutral-500">{kpi.label}</div>
+              <div className="font-mono tabular-nums text-2xl font-bold mt-1">{kpi.value}</div>
+            </div>
+          );
+        })}
       </div>
 
       {/* OVERVIEW CHARTS */}

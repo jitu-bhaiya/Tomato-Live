@@ -15,6 +15,11 @@ import {
   parsePaymentWebhookPayload,
   verifyWebhookSignature,
 } from './rules';
+import {
+  formatIndianPhone,
+  normalizeIndianPhone,
+  sanitizeIndianPhoneInput,
+} from './phone';
 import type { Coupon, LatLng, Order, RiderProfile } from './types';
 
 test('order state machine allows legal transitions and rejects invalid jumps', () => {
@@ -325,3 +330,15 @@ test('payment webhook parser supports evaluator nested format and flat legacy fo
   assert.equal(missing.ok, false);
 });
 
+test('phone normalization and paste sanitization handle +91, leading 0, and formatting', () => {
+  assert.equal(normalizeIndianPhone('9829011223'), '9829011223');
+  assert.equal(normalizeIndianPhone('+91 98290 11223'), '9829011223');
+  assert.equal(normalizeIndianPhone('09829011223'), '9829011223');
+  assert.equal(normalizeIndianPhone('12345'), null);
+  assert.equal(normalizeIndianPhone('9198290112234'), null);
+
+  assert.equal(formatIndianPhone('9829011223'), '+91 98290 11223');
+  assert.equal(sanitizeIndianPhoneInput('+91 98290 11223'), '9829011223');
+  assert.equal(sanitizeIndianPhoneInput('098290-11223'), '9829011223');
+  assert.equal(sanitizeIndianPhoneInput('98290abc11223'), '9829011223');
+});

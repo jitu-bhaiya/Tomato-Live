@@ -20,6 +20,7 @@ import {
   parsePaymentWebhookPayload,
   verifyWebhookSignature,
 } from './shared/rules';
+import { formatIndianPhone, normalizeIndianPhone } from './shared/phone';
 import type {
   DeliveryEvent,
   LatLng,
@@ -536,6 +537,148 @@ async function createApp() {
     });
   });
 
+  // Mobile number + dummy OTP auth (in-memory single-use challenges with TTL & attempt cap)
+  const otpChallenges = new Map<
+    string,
+    { code: string; expiresAt: number; attempts: number; lastSentAt: number }
+  >();
+  const OTP_TTL_MS = 5 * 60_000;
+  const OTP_RESEND_COOLDOWN_MS = 15_000;
+  const OTP_MAX_ATTEMPTS = 5;
+  const OTP_MAX_CHALLENGES = 10_000;
+
+  const findUserByPhone = (digits: string) =>
+    db.state.users.find((u) => normalizeIndianPhone(u.phone || '') === digits);
+
+  app.post('/api/auth/otp/send', rateLimit(20), (req, res) => {
+    const rawPhone = String(req.body?.phone ?? '').trim();
+    const digits = normalizeIndianPhone(rawPhone);
+    if (!digits) {
+      res.status(400).json({ error: 'Enter a valid 10-digit mobile number.' });
+      return;
+    }
+
+    const now = Date.now();
+    const existingChallenge = otpChallenges.get(digits);
+    if (existingChallenge && now - existingChallenge.lastSentAt < OTP_RESEND_COOLDOWN_MS) {
+      const waitSec = Math.ceil((OTP_RESEND_COOLDOWN_MS - (now - existingChallenge.lastSentAt)) / 1000);
+      res.status(429).json({ error: `Please wait ${waitSec}s before requesting a new OTP.` });
+      return;
+    }
+
+    // Lazily prune expired OTP entries and bound memory footprint
+    for (const [k, v] of otpChallenges.entries()) {
+      if (v.expiresAt <= now) otpChallenges.delete(k);
+    }
+    if (otpChallenges.size >= OTP_MAX_CHALLENGES) {
+      const oldestKey = otpChallenges.keys().next().value;
+      if (oldestKey) otpChallenges.delete(oldestKey);
+    }
+
+    const code = crypto.randomInt(100000, 1000000).toString();
+    otpChallenges.set(digits, {
+      code,
+      expiresAt: now + OTP_TTL_MS,
+      attempts: 0,
+      lastSentAt: now,
+    });
+
+    const existingUser = findUserByPhone(digits);
+    res.json({
+      sent: true,
+      phone: formatIndianPhone(digits),
+      normalizedPhone: digits,
+      expiresInSeconds: Math.floor(OTP_TTL_MS / 1000),
+      isExistingUser: Boolean(existingUser),
+      demoOtp: code,
+    });
+  });
+
+  app.post('/api/auth/otp/verify', rateLimit(30), async (req, res) => {
+    const parsed = z
+      .object({
+        phone: z.string().min(10).max(20),
+        otp: z.string().regex(/^\d{6}$/, 'OTP must be a 6-digit code.'),
+        name: z.string().min(2).max(80).optional(),
+      })
+      .safeParse(req.body);
+
+    if (!parsed.success) {
+      res.status(400).json({ error: 'Enter a valid 10-digit mobile number and 6-digit OTP.' });
+      return;
+    }
+
+    const digits = normalizeIndianPhone(parsed.data.phone);
+    if (!digits) {
+      res.status(400).json({ error: 'Enter a valid 10-digit mobile number.' });
+      return;
+    }
+
+    const challenge = otpChallenges.get(digits);
+    if (!challenge || challenge.expiresAt <= Date.now()) {
+      otpChallenges.delete(digits);
+      res.status(400).json({ error: 'OTP expired or not found. Please request a new OTP.' });
+      return;
+    }
+
+    if (challenge.attempts >= OTP_MAX_ATTEMPTS) {
+      otpChallenges.delete(digits);
+      res.status(429).json({ error: 'Too many invalid attempts. Please request a new OTP.' });
+      return;
+    }
+
+    const providedBuf = Buffer.from(parsed.data.otp, 'utf8');
+    const expectedBuf = Buffer.from(challenge.code, 'utf8');
+    const matches =
+      providedBuf.length === expectedBuf.length && crypto.timingSafeEqual(providedBuf, expectedBuf);
+
+    if (!matches) {
+      challenge.attempts += 1;
+      const remaining = Math.max(0, OTP_MAX_ATTEMPTS - challenge.attempts);
+      res.status(401).json({
+        error:
+          remaining > 0
+            ? `Invalid OTP. ${remaining} attempt${remaining === 1 ? '' : 's'} remaining.`
+            : 'Invalid OTP. Please request a new OTP.',
+      });
+      return;
+    }
+
+    // Consume single-use OTP
+    otpChallenges.delete(digits);
+
+    const formattedPhone = formatIndianPhone(digits);
+    const { publicUser, isNewUser } = await db.withTransaction((state) => {
+      let user = state.users.find((u) => normalizeIndianPhone(u.phone || '') === digits);
+      let created = false;
+      if (!user) {
+        created = true;
+        const nowIso = new Date().toISOString();
+        user = {
+          id: `usr_${crypto.randomBytes(6).toString('hex')}`,
+          name: parsed.data.name?.trim() || `Tomato User ${digits.slice(-4)}`,
+          email: `mobile_${digits}@tomatolive.io`,
+          phone: formattedPhone,
+          role: 'CUSTOMER',
+          passwordHash: hashPassword(crypto.randomBytes(18).toString('hex')),
+          emailVerified: true,
+          createdAt: nowIso,
+        };
+        state.users.push(user);
+      }
+      return { publicUser: db.toPublicUser(user), isNewUser: created };
+    });
+
+    const tokens = issueTokenPair(publicUser);
+    res.status(isNewUser ? 201 : 200).json({
+      user: publicUser,
+      isNewUser,
+      token: tokens.accessToken,
+      accessToken: tokens.accessToken,
+      refreshToken: tokens.refreshToken,
+    });
+  });
+
   app.post('/api/auth/refresh', (req, res) => {
     const refreshToken = String(req.body?.refreshToken ?? '').trim();
     const payload = verifyJwt(refreshToken);
@@ -978,7 +1121,13 @@ async function createApp() {
     if (user.role === 'CUSTOMER') {
       list = list.filter((o) => o.customerId === user.sub);
     } else if (user.role === 'RESTAURANT') {
-      list = list.filter((o) => o.restaurantId === user.restaurantId);
+      const ownedRestaurantIds = new Set(
+        db.state.restaurants
+          .filter((r) => r.ownerUserId === user.sub)
+          .map((r) => r.id),
+      );
+      if (user.restaurantId) ownedRestaurantIds.add(user.restaurantId);
+      list = list.filter((o) => ownedRestaurantIds.has(o.restaurantId));
     } else if (user.role === 'RIDER') {
       list = list.filter((o) => o.assignedRiderId === user.riderId);
     }
@@ -1207,8 +1356,15 @@ async function createApp() {
 
       // Enforce ownership when authenticated
       if (req.user) {
-        if (req.user.role === 'RESTAURANT' && order.restaurantId !== req.user.restaurantId) {
-          return { ok: false as const, status: 403, error: 'Order belongs to another restaurant.' };
+        if (req.user.role === 'RESTAURANT') {
+          const ownsRestaurant =
+            order.restaurantId === req.user.restaurantId ||
+            state.restaurants.some(
+              (r) => r.id === order.restaurantId && r.ownerUserId === req.user!.sub,
+            );
+          if (!ownsRestaurant) {
+            return { ok: false as const, status: 403, error: 'Order belongs to another restaurant.' };
+          }
         }
         if (req.user.role === 'RIDER' && order.assignedRiderId !== req.user.riderId) {
           return { ok: false as const, status: 403, error: 'Order is not assigned to this rider.' };

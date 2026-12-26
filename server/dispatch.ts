@@ -339,6 +339,22 @@ export class DispatchEngine {
         }
       }
 
+      // If all eligible riders were already tried & expired in this round, cycle to a fresh round instead of deadlocking
+      if (candidatePairs.length === 0 && job.excludedRiderIds.length > 0) {
+        const freshCandidates: typeof candidatePairs = [];
+        const emptyExcluded = new Set<string>();
+        for (const rider of state.riders) {
+          if (!isRiderEligibleForDispatch(rider, emptyExcluded)) continue;
+          if (!hasOfferRoom(rider)) continue;
+          const dist = haversineDistanceKm(rider.location, restaurant.location);
+          freshCandidates.push(evaluateCandidate(rider, dist));
+        }
+        if (freshCandidates.length > 0) {
+          job.excludedRiderIds = [];
+          candidatePairs.push(...freshCandidates);
+        }
+      }
+
       candidatePairs.sort((a, b) => a.score - b.score);
 
       if (candidatePairs.length === 0) {

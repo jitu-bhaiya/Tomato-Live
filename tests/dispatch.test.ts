@@ -385,3 +385,41 @@ test('dispatch worker avoids batching opposite-direction order and enforces in-f
   engine.shutdown();
 });
 
+test('dispatch resets excludedRiderIds and re-offers after every rider has expired in a round', async () => {
+  const { store, geo, engine } = createIsolatedEnv(5000);
+  const freshIso = new Date().toISOString();
+
+  // Only Kabir is online
+  for (const r of store.state.riders) {
+    if (r.id === 'rider_kabir') {
+      r.availability = 'ONLINE';
+      r.activeOrderIds = [];
+      r.lastLocationAt = freshIso;
+      geo.geoAdd(r.id, r.location);
+    } else {
+      r.availability = 'OFFLINE';
+      geo.geoRemove(r.id);
+    }
+  }
+
+  const order = store.state.orders.find((o) => o.id === 'ord_live_102')!;
+  order.status = 'READY';
+  order.assignedRiderId = undefined;
+
+  // First offer goes to Kabir -> expire it (adds Kabir to excludedRiderIds)
+  await engine.enqueueOrderDispatch(order.id);
+  const firstOffer = store.state.offers.find((o) => o.orderId === order.id && o.status === 'PENDING')!;
+  assert.equal(firstOffer.riderId, 'rider_kabir');
+
+  await engine.expireOffer(firstOffer.id);
+
+  // Kabir should receive a fresh round offer instead of deadlocking in RETRYING forever
+  const secondOffer = store.state.offers.find((o) => o.orderId === order.id && o.status === 'PENDING');
+  assert.ok(secondOffer, 'Expected dispatch to cycle back to online rider after round exhaustion');
+  assert.equal(secondOffer.riderId, 'rider_kabir');
+  assert.equal(store.state.dispatchJobs.find((j) => j.orderId === order.id)?.status, 'OFFERING');
+
+  engine.shutdown();
+});
+
+

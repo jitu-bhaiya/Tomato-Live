@@ -276,9 +276,25 @@ export function RiderDashboard({ user, onToast }: RiderDashboardProps) {
           Incoming delivery offers ({offers.length})
         </h2>
         {offers.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-neutral-300 dark:border-neutral-700 p-6 text-center text-xs text-neutral-500">
-            No active offers right now. Stay online to receive nearby dispatch offers automatically.
-          </div>
+          rider?.availability === 'OFFLINE' ? (
+            <div className="rounded-2xl border border-amber-300 dark:border-amber-700/70 bg-amber-50/70 dark:bg-amber-950/30 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="text-xs text-amber-900 dark:text-amber-200">
+                <div className="font-semibold text-sm mb-0.5">You are currently OFFLINE</div>
+                Offline riders do not receive delivery offers. Tap <strong>Go Online</strong> to start receiving nearby orders marked READY.
+              </div>
+              <button
+                type="button"
+                onClick={toggleAvailability}
+                className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shrink-0 cursor-pointer"
+              >
+                Go Online
+              </button>
+            </div>
+          ) : (
+            <div className="rounded-2xl border border-dashed border-neutral-300 dark:border-neutral-700 p-6 text-center text-xs text-neutral-500">
+              No active offers right now. Orders are dispatched here only after a restaurant marks them <strong>READY</strong> — offers go to the nearest online rider first and roll over every 30s.
+            </div>
+          )
         ) : (
           <div className="space-y-3">
             {offers.map((offer) => {
@@ -298,6 +314,14 @@ export function RiderDashboard({ user, onToast }: RiderDashboardProps) {
                       <span>Pickup {offer.pickupDistanceKm} km</span>
                       <span aria-hidden="true"> · </span>
                       <span>Drop {offer.deliveryDistanceKm} km</span>
+                      {(offer as { batched?: boolean }).batched && (
+                        <>
+                          <span aria-hidden="true"> · </span>
+                          <span className="font-semibold text-indigo-600 dark:text-indigo-400">
+                            Batched route
+                          </span>
+                        </>
+                      )}
                     </div>
                     <div className="font-display text-base font-bold mt-1">{offer.restaurantName}</div>
                     <div className="mt-1 text-xs font-mono tabular-nums">

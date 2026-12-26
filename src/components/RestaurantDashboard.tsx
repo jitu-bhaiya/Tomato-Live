@@ -315,6 +315,8 @@ export function RestaurantDashboard({ user, onToast }: RestaurantDashboardProps)
                       <div className="text-xs text-neutral-500 flex flex-wrap items-center gap-1.5">
                         <span className="font-mono font-semibold text-[#202124] dark:text-white">{order.id}</span>
                         <span aria-hidden="true">·</span>
+                        <span className="font-medium text-neutral-700 dark:text-neutral-300">{order.restaurantName}</span>
+                        <span aria-hidden="true">·</span>
                         <span>{order.status.replace('_', ' ')}</span>
                         <span aria-hidden="true">·</span>
                         <span>Payment: {order.paymentStatus}</span>
